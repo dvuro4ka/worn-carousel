@@ -22,15 +22,62 @@
     "close": "В карточках WORN есть замеры. Держи размеры любимых вещей под рукой.",
     "photo": "measure",
     "caption": "Размер без примерки\n\nСверь вещь с той, которую уже носишь.\n\nТвоя точка отсчёта. Возьми любимый свитшот. Разложи его ровно и измерь ширину под проймами.\n\nПроверь длину. Сравни расстояние от верхней точки плеча до низа. Пара сантиметров может изменить силуэт.\n\nДумай о слое. Если под вещью будет худи или плотная футболка, сравнивай замеры с таким же комплектом.\n\nВ карточках WORN есть замеры. Держи размеры любимых вещей под рукой.\n\n@wornitem",
-    "files": [
-      "media/01/01.jpg",
-      "media/01/02.jpg",
-      "media/01/03.jpg",
-      "media/01/04.jpg",
-      "media/01/05.jpg"
-    ],
-    "thumb": "media/01/thumb.webp",
-    "download": "downloads/WORN-01.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/01/01.jpg",
+          "media/01/02.jpg",
+          "media/01/03.jpg",
+          "media/01/04.jpg",
+          "media/01/05.jpg"
+        ],
+        "previews": [
+          "media/01/thumb.webp",
+          "media/01/02-thumb.webp",
+          "media/01/03-thumb.webp",
+          "media/01/04-thumb.webp",
+          "media/01/05-thumb.webp"
+        ],
+        "thumb": "media/01/thumb.webp",
+        "download": "downloads/WORN-01.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/01/01.jpg",
+          "media/archive/01/02.jpg",
+          "media/archive/01/03.jpg",
+          "media/archive/01/04.jpg",
+          "media/archive/01/05.jpg"
+        ],
+        "previews": [
+          "media/archive/01/thumb.webp",
+          "media/archive/01/02-thumb.webp",
+          "media/archive/01/03-thumb.webp",
+          "media/archive/01/04-thumb.webp",
+          "media/archive/01/05-thumb.webp"
+        ],
+        "thumb": "media/archive/01/thumb.webp",
+        "download": "downloads/WORN-archive-01.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/01/01.jpg",
+          "media/track/01/02.jpg",
+          "media/track/01/03.jpg",
+          "media/track/01/04.jpg",
+          "media/track/01/05.jpg"
+        ],
+        "previews": [
+          "media/track/01/thumb.webp",
+          "media/track/01/02-thumb.webp",
+          "media/track/01/03-thumb.webp",
+          "media/track/01/04-thumb.webp",
+          "media/track/01/05-thumb.webp"
+        ],
+        "thumb": "media/track/01/thumb.webp",
+        "download": "downloads/WORN-track-01.zip"
+      }
+    },
     "sources": []
   },
   {
@@ -56,15 +103,62 @@
     "close": "Хочешь свободную посадку? Сверь длину и ширину с любимым оверсайзом.",
     "photo": "fit",
     "caption": "Оверсайз или просто велик?\n\nСмотри на плечо, низ и рукава.\n\nПлечо. Спущенный шов может быть частью кроя. Посмотри, как он лежит, когда руки опущены.\n\nНиз. Реши, где должна закончиться вещь. Длинный верх закрывает пояс и меняет пропорции.\n\nРукав. Манжета, которая держится на запястье, сохраняет форму даже у широкого рукава.\n\nХочешь свободную посадку? Сверь длину и ширину с любимым оверсайзом.\n\n@wornitem",
-    "files": [
-      "media/02/01.jpg",
-      "media/02/02.jpg",
-      "media/02/03.jpg",
-      "media/02/04.jpg",
-      "media/02/05.jpg"
-    ],
-    "thumb": "media/02/thumb.webp",
-    "download": "downloads/WORN-02.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/02/01.jpg",
+          "media/02/02.jpg",
+          "media/02/03.jpg",
+          "media/02/04.jpg",
+          "media/02/05.jpg"
+        ],
+        "previews": [
+          "media/02/thumb.webp",
+          "media/02/02-thumb.webp",
+          "media/02/03-thumb.webp",
+          "media/02/04-thumb.webp",
+          "media/02/05-thumb.webp"
+        ],
+        "thumb": "media/02/thumb.webp",
+        "download": "downloads/WORN-02.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/02/01.jpg",
+          "media/archive/02/02.jpg",
+          "media/archive/02/03.jpg",
+          "media/archive/02/04.jpg",
+          "media/archive/02/05.jpg"
+        ],
+        "previews": [
+          "media/archive/02/thumb.webp",
+          "media/archive/02/02-thumb.webp",
+          "media/archive/02/03-thumb.webp",
+          "media/archive/02/04-thumb.webp",
+          "media/archive/02/05-thumb.webp"
+        ],
+        "thumb": "media/archive/02/thumb.webp",
+        "download": "downloads/WORN-archive-02.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/02/01.jpg",
+          "media/track/02/02.jpg",
+          "media/track/02/03.jpg",
+          "media/track/02/04.jpg",
+          "media/track/02/05.jpg"
+        ],
+        "previews": [
+          "media/track/02/thumb.webp",
+          "media/track/02/02-thumb.webp",
+          "media/track/02/03-thumb.webp",
+          "media/track/02/04-thumb.webp",
+          "media/track/02/05-thumb.webp"
+        ],
+        "thumb": "media/track/02/thumb.webp",
+        "download": "downloads/WORN-track-02.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/106"
     ]
@@ -92,15 +186,62 @@
     "close": "Сравнивай одинаковые способы замера. Так цифры будут сопоставимы.",
     "photo": "archive",
     "caption": "Что мерить у куртки\n\nЧетыре точки перед покупкой верхней одежды.\n\nШирина. Застегни куртку и измерь расстояние между проймами на плоскости.\n\nДлина и плечи. Запиши длину от верхней точки плеча. Плечи измеряй между швами, если они выражены.\n\nРукав. У обычного рукава начни от плечевого шва. У реглана удобнее мерить от горловины.\n\nСравнивай одинаковые способы замера. Так цифры будут сопоставимы.\n\n@wornitem",
-    "files": [
-      "media/03/01.jpg",
-      "media/03/02.jpg",
-      "media/03/03.jpg",
-      "media/03/04.jpg",
-      "media/03/05.jpg"
-    ],
-    "thumb": "media/03/thumb.webp",
-    "download": "downloads/WORN-03.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/03/01.jpg",
+          "media/03/02.jpg",
+          "media/03/03.jpg",
+          "media/03/04.jpg",
+          "media/03/05.jpg"
+        ],
+        "previews": [
+          "media/03/thumb.webp",
+          "media/03/02-thumb.webp",
+          "media/03/03-thumb.webp",
+          "media/03/04-thumb.webp",
+          "media/03/05-thumb.webp"
+        ],
+        "thumb": "media/03/thumb.webp",
+        "download": "downloads/WORN-03.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/03/01.jpg",
+          "media/archive/03/02.jpg",
+          "media/archive/03/03.jpg",
+          "media/archive/03/04.jpg",
+          "media/archive/03/05.jpg"
+        ],
+        "previews": [
+          "media/archive/03/thumb.webp",
+          "media/archive/03/02-thumb.webp",
+          "media/archive/03/03-thumb.webp",
+          "media/archive/03/04-thumb.webp",
+          "media/archive/03/05-thumb.webp"
+        ],
+        "thumb": "media/archive/03/thumb.webp",
+        "download": "downloads/WORN-archive-03.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/03/01.jpg",
+          "media/track/03/02.jpg",
+          "media/track/03/03.jpg",
+          "media/track/03/04.jpg",
+          "media/track/03/05.jpg"
+        ],
+        "previews": [
+          "media/track/03/thumb.webp",
+          "media/track/03/02-thumb.webp",
+          "media/track/03/03-thumb.webp",
+          "media/track/03/04-thumb.webp",
+          "media/track/03/05-thumb.webp"
+        ],
+        "thumb": "media/track/03/thumb.webp",
+        "download": "downloads/WORN-track-03.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/97"
     ]
@@ -128,15 +269,62 @@
     "close": "Настроение посадки определяют ширина и длина вместе. Сверяй обе цифры.",
     "photo": "fit",
     "caption": "Широкий и короткий\n\nКак читать посадку boxy по замерам.\n\nГде объём. У свободного верха ширина может быть больше, чем у привычного свитшота того же размера.\n\nГде заканчивается. Сравни длину от плеча. Такая вещь часто заканчивается ближе к поясу.\n\nС чем носить. Прямые брюки и футболка, которая видна снизу на пару сантиметров, показывают форму верха.\n\nНастроение посадки определяют ширина и длина вместе. Сверяй обе цифры.\n\n@wornitem",
-    "files": [
-      "media/04/01.jpg",
-      "media/04/02.jpg",
-      "media/04/03.jpg",
-      "media/04/04.jpg",
-      "media/04/05.jpg"
-    ],
-    "thumb": "media/04/thumb.webp",
-    "download": "downloads/WORN-04.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/04/01.jpg",
+          "media/04/02.jpg",
+          "media/04/03.jpg",
+          "media/04/04.jpg",
+          "media/04/05.jpg"
+        ],
+        "previews": [
+          "media/04/thumb.webp",
+          "media/04/02-thumb.webp",
+          "media/04/03-thumb.webp",
+          "media/04/04-thumb.webp",
+          "media/04/05-thumb.webp"
+        ],
+        "thumb": "media/04/thumb.webp",
+        "download": "downloads/WORN-04.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/04/01.jpg",
+          "media/archive/04/02.jpg",
+          "media/archive/04/03.jpg",
+          "media/archive/04/04.jpg",
+          "media/archive/04/05.jpg"
+        ],
+        "previews": [
+          "media/archive/04/thumb.webp",
+          "media/archive/04/02-thumb.webp",
+          "media/archive/04/03-thumb.webp",
+          "media/archive/04/04-thumb.webp",
+          "media/archive/04/05-thumb.webp"
+        ],
+        "thumb": "media/archive/04/thumb.webp",
+        "download": "downloads/WORN-archive-04.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/04/01.jpg",
+          "media/track/04/02.jpg",
+          "media/track/04/03.jpg",
+          "media/track/04/04.jpg",
+          "media/track/04/05.jpg"
+        ],
+        "previews": [
+          "media/track/04/thumb.webp",
+          "media/track/04/02-thumb.webp",
+          "media/track/04/03-thumb.webp",
+          "media/track/04/04-thumb.webp",
+          "media/track/04/05-thumb.webp"
+        ],
+        "thumb": "media/track/04/thumb.webp",
+        "download": "downloads/WORN-track-04.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/101",
       "https://t.me/wornitem/106"
@@ -165,15 +353,62 @@
     "close": "Если метод в карточке неясен, попроси уточнить, откуда снят замер.",
     "photo": "measure",
     "caption": "Плечо сложно измерить\n\nЧто делать с регланом и спущенным плечом.\n\nУзнай конструкцию. У реглана шов уходит к горловине. У спущенного плеча обычный шов смещён к руке.\n\nВозьми две мерки. Сравни общую длину рукава от горловины и ширину между проймами.\n\nПодними руку. Проверь по своей вещи, где должен остаться край рукава, если руки вытянуты вперёд.\n\nЕсли метод в карточке неясен, попроси уточнить, откуда снят замер.\n\n@wornitem",
-    "files": [
-      "media/05/01.jpg",
-      "media/05/02.jpg",
-      "media/05/03.jpg",
-      "media/05/04.jpg",
-      "media/05/05.jpg"
-    ],
-    "thumb": "media/05/thumb.webp",
-    "download": "downloads/WORN-05.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/05/01.jpg",
+          "media/05/02.jpg",
+          "media/05/03.jpg",
+          "media/05/04.jpg",
+          "media/05/05.jpg"
+        ],
+        "previews": [
+          "media/05/thumb.webp",
+          "media/05/02-thumb.webp",
+          "media/05/03-thumb.webp",
+          "media/05/04-thumb.webp",
+          "media/05/05-thumb.webp"
+        ],
+        "thumb": "media/05/thumb.webp",
+        "download": "downloads/WORN-05.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/05/01.jpg",
+          "media/archive/05/02.jpg",
+          "media/archive/05/03.jpg",
+          "media/archive/05/04.jpg",
+          "media/archive/05/05.jpg"
+        ],
+        "previews": [
+          "media/archive/05/thumb.webp",
+          "media/archive/05/02-thumb.webp",
+          "media/archive/05/03-thumb.webp",
+          "media/archive/05/04-thumb.webp",
+          "media/archive/05/05-thumb.webp"
+        ],
+        "thumb": "media/archive/05/thumb.webp",
+        "download": "downloads/WORN-archive-05.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/05/01.jpg",
+          "media/track/05/02.jpg",
+          "media/track/05/03.jpg",
+          "media/track/05/04.jpg",
+          "media/track/05/05.jpg"
+        ],
+        "previews": [
+          "media/track/05/thumb.webp",
+          "media/track/05/02-thumb.webp",
+          "media/track/05/03-thumb.webp",
+          "media/track/05/04-thumb.webp",
+          "media/track/05/05-thumb.webp"
+        ],
+        "thumb": "media/track/05/thumb.webp",
+        "download": "downloads/WORN-track-05.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/105"
     ]
@@ -201,15 +436,62 @@
     "close": "В архиве WORN есть лоты с фото и отдельными комментариями о нюансах.",
     "photo": "condition",
     "caption": "Что значит 9 из 10\n\nОценка помогает сориентироваться. Решают детали.\n\nОткрой крупный план. Ищи фото манжет, горловины и низа. Именно эти участки много трутся.\n\nПрочитай комментарий. Катышки, выцветание и пятно ощущаются по-разному. Смотри, что именно указано.\n\nПроверь самую важную зону. Если след на груди будет тебя раздражать, оценка не заменит снимок при дневном свете.\n\nВ архиве WORN есть лоты с фото и отдельными комментариями о нюансах.\n\n@wornitem",
-    "files": [
-      "media/06/01.jpg",
-      "media/06/02.jpg",
-      "media/06/03.jpg",
-      "media/06/04.jpg",
-      "media/06/05.jpg"
-    ],
-    "thumb": "media/06/thumb.webp",
-    "download": "downloads/WORN-06.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/06/01.jpg",
+          "media/06/02.jpg",
+          "media/06/03.jpg",
+          "media/06/04.jpg",
+          "media/06/05.jpg"
+        ],
+        "previews": [
+          "media/06/thumb.webp",
+          "media/06/02-thumb.webp",
+          "media/06/03-thumb.webp",
+          "media/06/04-thumb.webp",
+          "media/06/05-thumb.webp"
+        ],
+        "thumb": "media/06/thumb.webp",
+        "download": "downloads/WORN-06.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/06/01.jpg",
+          "media/archive/06/02.jpg",
+          "media/archive/06/03.jpg",
+          "media/archive/06/04.jpg",
+          "media/archive/06/05.jpg"
+        ],
+        "previews": [
+          "media/archive/06/thumb.webp",
+          "media/archive/06/02-thumb.webp",
+          "media/archive/06/03-thumb.webp",
+          "media/archive/06/04-thumb.webp",
+          "media/archive/06/05-thumb.webp"
+        ],
+        "thumb": "media/archive/06/thumb.webp",
+        "download": "downloads/WORN-archive-06.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/06/01.jpg",
+          "media/track/06/02.jpg",
+          "media/track/06/03.jpg",
+          "media/track/06/04.jpg",
+          "media/track/06/05.jpg"
+        ],
+        "previews": [
+          "media/track/06/thumb.webp",
+          "media/track/06/02-thumb.webp",
+          "media/track/06/03-thumb.webp",
+          "media/track/06/04-thumb.webp",
+          "media/track/06/05-thumb.webp"
+        ],
+        "thumb": "media/track/06/thumb.webp",
+        "download": "downloads/WORN-track-06.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/94?single",
       "https://t.me/wornitem/95?single"
@@ -238,15 +520,62 @@
     "close": "Одно фото вещи целиком плюс два крупных плана дают больше, чем один красивый кадр.",
     "photo": "condition",
     "caption": "Зоны, которые выдают износ\n\nКуда смотреть на фото свитшота.\n\nГорловина. Посмотри, держит ли она форму. Волна по кромке заметнее на спокойном однотонном фоне.\n\nМанжеты. Сверь правую и левую. Следы трения и растянутая резинка выглядят по-разному.\n\nНиз и подмышки. Попроси крупный кадр, если есть затемнение или фото слишком контрастное.\n\nОдно фото вещи целиком плюс два крупных плана дают больше, чем один красивый кадр.\n\n@wornitem",
-    "files": [
-      "media/07/01.jpg",
-      "media/07/02.jpg",
-      "media/07/03.jpg",
-      "media/07/04.jpg",
-      "media/07/05.jpg"
-    ],
-    "thumb": "media/07/thumb.webp",
-    "download": "downloads/WORN-07.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/07/01.jpg",
+          "media/07/02.jpg",
+          "media/07/03.jpg",
+          "media/07/04.jpg",
+          "media/07/05.jpg"
+        ],
+        "previews": [
+          "media/07/thumb.webp",
+          "media/07/02-thumb.webp",
+          "media/07/03-thumb.webp",
+          "media/07/04-thumb.webp",
+          "media/07/05-thumb.webp"
+        ],
+        "thumb": "media/07/thumb.webp",
+        "download": "downloads/WORN-07.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/07/01.jpg",
+          "media/archive/07/02.jpg",
+          "media/archive/07/03.jpg",
+          "media/archive/07/04.jpg",
+          "media/archive/07/05.jpg"
+        ],
+        "previews": [
+          "media/archive/07/thumb.webp",
+          "media/archive/07/02-thumb.webp",
+          "media/archive/07/03-thumb.webp",
+          "media/archive/07/04-thumb.webp",
+          "media/archive/07/05-thumb.webp"
+        ],
+        "thumb": "media/archive/07/thumb.webp",
+        "download": "downloads/WORN-archive-07.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/07/01.jpg",
+          "media/track/07/02.jpg",
+          "media/track/07/03.jpg",
+          "media/track/07/04.jpg",
+          "media/track/07/05.jpg"
+        ],
+        "previews": [
+          "media/track/07/thumb.webp",
+          "media/track/07/02-thumb.webp",
+          "media/track/07/03-thumb.webp",
+          "media/track/07/04-thumb.webp",
+          "media/track/07/05-thumb.webp"
+        ],
+        "thumb": "media/track/07/thumb.webp",
+        "download": "downloads/WORN-track-07.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/84?single",
       "https://t.me/wornitem/83?single"
@@ -275,15 +604,62 @@
     "close": "Оцени, нравится ли тебе вещь в её текущем виде. Убрать след удаётся не всегда.",
     "photo": "condition",
     "caption": "Пятно, патина, выцветание\n\nТри следа, которые по-разному влияют на покупку.\n\nПятно. Локальный участок с заметной границей. Проси показать его при рассеянном свете.\n\nВыцветание. Цвет уходит постепенно, часто на сгибах и открытых участках. На тёмной ткани это заметнее.\n\nПатина. Так могут описывать общий характер следов времени. Уточняй, что видно на конкретной вещи.\n\nОцени, нравится ли тебе вещь в её текущем виде. Убрать след удаётся не всегда.\n\n@wornitem",
-    "files": [
-      "media/08/01.jpg",
-      "media/08/02.jpg",
-      "media/08/03.jpg",
-      "media/08/04.jpg",
-      "media/08/05.jpg"
-    ],
-    "thumb": "media/08/thumb.webp",
-    "download": "downloads/WORN-08.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/08/01.jpg",
+          "media/08/02.jpg",
+          "media/08/03.jpg",
+          "media/08/04.jpg",
+          "media/08/05.jpg"
+        ],
+        "previews": [
+          "media/08/thumb.webp",
+          "media/08/02-thumb.webp",
+          "media/08/03-thumb.webp",
+          "media/08/04-thumb.webp",
+          "media/08/05-thumb.webp"
+        ],
+        "thumb": "media/08/thumb.webp",
+        "download": "downloads/WORN-08.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/08/01.jpg",
+          "media/archive/08/02.jpg",
+          "media/archive/08/03.jpg",
+          "media/archive/08/04.jpg",
+          "media/archive/08/05.jpg"
+        ],
+        "previews": [
+          "media/archive/08/thumb.webp",
+          "media/archive/08/02-thumb.webp",
+          "media/archive/08/03-thumb.webp",
+          "media/archive/08/04-thumb.webp",
+          "media/archive/08/05-thumb.webp"
+        ],
+        "thumb": "media/archive/08/thumb.webp",
+        "download": "downloads/WORN-archive-08.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/08/01.jpg",
+          "media/track/08/02.jpg",
+          "media/track/08/03.jpg",
+          "media/track/08/04.jpg",
+          "media/track/08/05.jpg"
+        ],
+        "previews": [
+          "media/track/08/thumb.webp",
+          "media/track/08/02-thumb.webp",
+          "media/track/08/03-thumb.webp",
+          "media/track/08/04-thumb.webp",
+          "media/track/08/05-thumb.webp"
+        ],
+        "thumb": "media/track/08/thumb.webp",
+        "download": "downloads/WORN-track-08.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/95?single",
       "https://t.me/wornitem/85?single"
@@ -312,15 +688,62 @@
     "close": "Если куртка нужна на каждый день, рабочая молния важнее красивого кадра.",
     "photo": "archive",
     "caption": "Молния без сюрпризов\n\nТри проверки для куртки на замке.\n\nНиз молнии. Попроси фото места, где соединяются две половины. Там видно состояние вставки и основания.\n\nБегунок. На видео попроси провести его от низа до верха. Так проще заметить заедание.\n\nЗубцы и ткань. Проверь, нет ли пропусков, перекосов и ткани, которая постоянно попадает в замок.\n\nЕсли куртка нужна на каждый день, рабочая молния важнее красивого кадра.\n\n@wornitem",
-    "files": [
-      "media/09/01.jpg",
-      "media/09/02.jpg",
-      "media/09/03.jpg",
-      "media/09/04.jpg",
-      "media/09/05.jpg"
-    ],
-    "thumb": "media/09/thumb.webp",
-    "download": "downloads/WORN-09.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/09/01.jpg",
+          "media/09/02.jpg",
+          "media/09/03.jpg",
+          "media/09/04.jpg",
+          "media/09/05.jpg"
+        ],
+        "previews": [
+          "media/09/thumb.webp",
+          "media/09/02-thumb.webp",
+          "media/09/03-thumb.webp",
+          "media/09/04-thumb.webp",
+          "media/09/05-thumb.webp"
+        ],
+        "thumb": "media/09/thumb.webp",
+        "download": "downloads/WORN-09.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/09/01.jpg",
+          "media/archive/09/02.jpg",
+          "media/archive/09/03.jpg",
+          "media/archive/09/04.jpg",
+          "media/archive/09/05.jpg"
+        ],
+        "previews": [
+          "media/archive/09/thumb.webp",
+          "media/archive/09/02-thumb.webp",
+          "media/archive/09/03-thumb.webp",
+          "media/archive/09/04-thumb.webp",
+          "media/archive/09/05-thumb.webp"
+        ],
+        "thumb": "media/archive/09/thumb.webp",
+        "download": "downloads/WORN-archive-09.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/09/01.jpg",
+          "media/track/09/02.jpg",
+          "media/track/09/03.jpg",
+          "media/track/09/04.jpg",
+          "media/track/09/05.jpg"
+        ],
+        "previews": [
+          "media/track/09/thumb.webp",
+          "media/track/09/02-thumb.webp",
+          "media/track/09/03-thumb.webp",
+          "media/track/09/04-thumb.webp",
+          "media/track/09/05-thumb.webp"
+        ],
+        "thumb": "media/track/09/thumb.webp",
+        "download": "downloads/WORN-track-09.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/97"
     ]
@@ -348,15 +771,62 @@
     "close": "Есть вопрос к вещи? Начни с фото внутренней бирки и общего кадра.",
     "photo": "care",
     "caption": "Бирка рассказывает часть истории\n\nЧто можно и чего нельзя узнать по ярлыку.\n\nСостав. Внутренний ярлык может подсказать уход и ощущения от ткани. Смотри его целиком.\n\nРазмер. Буква на бирке даёт ориентир. Для посадки проверь реальные замеры.\n\nВозраст. Одна бирка редко устанавливает год. Для точной датировки нужны дополнительные признаки и источники.\n\nЕсть вопрос к вещи? Начни с фото внутренней бирки и общего кадра.\n\n@wornitem",
-    "files": [
-      "media/10/01.jpg",
-      "media/10/02.jpg",
-      "media/10/03.jpg",
-      "media/10/04.jpg",
-      "media/10/05.jpg"
-    ],
-    "thumb": "media/10/thumb.webp",
-    "download": "downloads/WORN-10.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/10/01.jpg",
+          "media/10/02.jpg",
+          "media/10/03.jpg",
+          "media/10/04.jpg",
+          "media/10/05.jpg"
+        ],
+        "previews": [
+          "media/10/thumb.webp",
+          "media/10/02-thumb.webp",
+          "media/10/03-thumb.webp",
+          "media/10/04-thumb.webp",
+          "media/10/05-thumb.webp"
+        ],
+        "thumb": "media/10/thumb.webp",
+        "download": "downloads/WORN-10.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/10/01.jpg",
+          "media/archive/10/02.jpg",
+          "media/archive/10/03.jpg",
+          "media/archive/10/04.jpg",
+          "media/archive/10/05.jpg"
+        ],
+        "previews": [
+          "media/archive/10/thumb.webp",
+          "media/archive/10/02-thumb.webp",
+          "media/archive/10/03-thumb.webp",
+          "media/archive/10/04-thumb.webp",
+          "media/archive/10/05-thumb.webp"
+        ],
+        "thumb": "media/archive/10/thumb.webp",
+        "download": "downloads/WORN-archive-10.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/10/01.jpg",
+          "media/track/10/02.jpg",
+          "media/track/10/03.jpg",
+          "media/track/10/04.jpg",
+          "media/track/10/05.jpg"
+        ],
+        "previews": [
+          "media/track/10/thumb.webp",
+          "media/track/10/02-thumb.webp",
+          "media/track/10/03-thumb.webp",
+          "media/track/10/04-thumb.webp",
+          "media/track/10/05-thumb.webp"
+        ],
+        "thumb": "media/track/10/thumb.webp",
+        "download": "downloads/WORN-track-10.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/83?single"
     ]
@@ -384,15 +854,62 @@
     "close": "Примерь трек-куртку с самым простым низом в шкафу. Часто этого достаточно.",
     "photo": "styling",
     "caption": "Трек-куртка в городе\n\nОдин спортивный верх, три спокойных сочетания.\n\nС прямыми джинсами. Под куртку простая футболка. Оставь брюки без крупных нашивок, если у верха активные полосы.\n\nС широкими брюками. Слегка расстегни молнию. Открытая вертикаль делает объём сверху менее тяжёлым.\n\nПод пальто. Проверь, чтобы рукава свободно проходили в верхний слой. Пусть цвет куртки виден у горловины.\n\nПримерь трек-куртку с самым простым низом в шкафу. Часто этого достаточно.\n\n@wornitem",
-    "files": [
-      "media/11/01.jpg",
-      "media/11/02.jpg",
-      "media/11/03.jpg",
-      "media/11/04.jpg",
-      "media/11/05.jpg"
-    ],
-    "thumb": "media/11/thumb.webp",
-    "download": "downloads/WORN-11.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/11/01.jpg",
+          "media/11/02.jpg",
+          "media/11/03.jpg",
+          "media/11/04.jpg",
+          "media/11/05.jpg"
+        ],
+        "previews": [
+          "media/11/thumb.webp",
+          "media/11/02-thumb.webp",
+          "media/11/03-thumb.webp",
+          "media/11/04-thumb.webp",
+          "media/11/05-thumb.webp"
+        ],
+        "thumb": "media/11/thumb.webp",
+        "download": "downloads/WORN-11.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/11/01.jpg",
+          "media/archive/11/02.jpg",
+          "media/archive/11/03.jpg",
+          "media/archive/11/04.jpg",
+          "media/archive/11/05.jpg"
+        ],
+        "previews": [
+          "media/archive/11/thumb.webp",
+          "media/archive/11/02-thumb.webp",
+          "media/archive/11/03-thumb.webp",
+          "media/archive/11/04-thumb.webp",
+          "media/archive/11/05-thumb.webp"
+        ],
+        "thumb": "media/archive/11/thumb.webp",
+        "download": "downloads/WORN-archive-11.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/11/01.jpg",
+          "media/track/11/02.jpg",
+          "media/track/11/03.jpg",
+          "media/track/11/04.jpg",
+          "media/track/11/05.jpg"
+        ],
+        "previews": [
+          "media/track/11/thumb.webp",
+          "media/track/11/02-thumb.webp",
+          "media/track/11/03-thumb.webp",
+          "media/track/11/04-thumb.webp",
+          "media/track/11/05-thumb.webp"
+        ],
+        "thumb": "media/track/11/thumb.webp",
+        "download": "downloads/WORN-track-11.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/97"
     ]
@@ -420,15 +937,62 @@
     "close": "Проверь, удобно ли сидеть и двигать руками в обоих слоях.",
     "photo": "fit",
     "caption": "Свитшот поверх рубашки\n\nКак показать слои и сохранить посадку.\n\nВорот. Оставь воротник снаружи, только если он лежит ровно и хорошо виден.\n\nПодол. Короткий край рубашки под свитшотом работает как контрастная полоска.\n\nРукав. Если рукава собираются комком, возьми рубашку тоньше или свитшот свободнее.\n\nПроверь, удобно ли сидеть и двигать руками в обоих слоях.\n\n@wornitem",
-    "files": [
-      "media/12/01.jpg",
-      "media/12/02.jpg",
-      "media/12/03.jpg",
-      "media/12/04.jpg",
-      "media/12/05.jpg"
-    ],
-    "thumb": "media/12/thumb.webp",
-    "download": "downloads/WORN-12.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/12/01.jpg",
+          "media/12/02.jpg",
+          "media/12/03.jpg",
+          "media/12/04.jpg",
+          "media/12/05.jpg"
+        ],
+        "previews": [
+          "media/12/thumb.webp",
+          "media/12/02-thumb.webp",
+          "media/12/03-thumb.webp",
+          "media/12/04-thumb.webp",
+          "media/12/05-thumb.webp"
+        ],
+        "thumb": "media/12/thumb.webp",
+        "download": "downloads/WORN-12.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/12/01.jpg",
+          "media/archive/12/02.jpg",
+          "media/archive/12/03.jpg",
+          "media/archive/12/04.jpg",
+          "media/archive/12/05.jpg"
+        ],
+        "previews": [
+          "media/archive/12/thumb.webp",
+          "media/archive/12/02-thumb.webp",
+          "media/archive/12/03-thumb.webp",
+          "media/archive/12/04-thumb.webp",
+          "media/archive/12/05-thumb.webp"
+        ],
+        "thumb": "media/archive/12/thumb.webp",
+        "download": "downloads/WORN-archive-12.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/12/01.jpg",
+          "media/track/12/02.jpg",
+          "media/track/12/03.jpg",
+          "media/track/12/04.jpg",
+          "media/track/12/05.jpg"
+        ],
+        "previews": [
+          "media/track/12/thumb.webp",
+          "media/track/12/02-thumb.webp",
+          "media/track/12/03-thumb.webp",
+          "media/track/12/04-thumb.webp",
+          "media/track/12/05-thumb.webp"
+        ],
+        "thumb": "media/track/12/thumb.webp",
+        "download": "downloads/WORN-track-12.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/106"
     ]
@@ -456,15 +1020,62 @@
     "close": "Возьми одну серую вещь и собери образ вокруг фактуры, которую на ней видно.",
     "photo": "styling",
     "caption": "Серая база без скуки\n\nПерестрой образ за счёт материала и формы.\n\nДва серых. Соедини светлый меланж и графит. Разница по тону отделит верх от низа.\n\nТри фактуры. Хлопок, деним и гладкая курточная ткань дают глубину спокойной палитре.\n\nОдин акцент. Цветная кепка, носки или сумка меняют ощущение от всего комплекта.\n\nВозьми одну серую вещь и собери образ вокруг фактуры, которую на ней видно.\n\n@wornitem",
-    "files": [
-      "media/13/01.jpg",
-      "media/13/02.jpg",
-      "media/13/03.jpg",
-      "media/13/04.jpg",
-      "media/13/05.jpg"
-    ],
-    "thumb": "media/13/thumb.webp",
-    "download": "downloads/WORN-13.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/13/01.jpg",
+          "media/13/02.jpg",
+          "media/13/03.jpg",
+          "media/13/04.jpg",
+          "media/13/05.jpg"
+        ],
+        "previews": [
+          "media/13/thumb.webp",
+          "media/13/02-thumb.webp",
+          "media/13/03-thumb.webp",
+          "media/13/04-thumb.webp",
+          "media/13/05-thumb.webp"
+        ],
+        "thumb": "media/13/thumb.webp",
+        "download": "downloads/WORN-13.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/13/01.jpg",
+          "media/archive/13/02.jpg",
+          "media/archive/13/03.jpg",
+          "media/archive/13/04.jpg",
+          "media/archive/13/05.jpg"
+        ],
+        "previews": [
+          "media/archive/13/thumb.webp",
+          "media/archive/13/02-thumb.webp",
+          "media/archive/13/03-thumb.webp",
+          "media/archive/13/04-thumb.webp",
+          "media/archive/13/05-thumb.webp"
+        ],
+        "thumb": "media/archive/13/thumb.webp",
+        "download": "downloads/WORN-archive-13.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/13/01.jpg",
+          "media/track/13/02.jpg",
+          "media/track/13/03.jpg",
+          "media/track/13/04.jpg",
+          "media/track/13/05.jpg"
+        ],
+        "previews": [
+          "media/track/13/thumb.webp",
+          "media/track/13/02-thumb.webp",
+          "media/track/13/03-thumb.webp",
+          "media/track/13/04-thumb.webp",
+          "media/track/13/05-thumb.webp"
+        ],
+        "thumb": "media/track/13/thumb.webp",
+        "download": "downloads/WORN-track-13.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/92?single",
       "https://t.me/wornitem/106"
@@ -493,15 +1104,62 @@
     "close": "Посмотри на комплект в зеркале издалека. Главный акцент должен считываться сразу.",
     "photo": "archive",
     "caption": "Футболка с графикой\n\nКак дать принту место в образе.\n\nПроверь масштаб. Крупный принт занимает почти весь перед. Оставь рядом достаточно спокойной ткани.\n\nСобери палитру. Подхвати один цвет принта в обуви или аксессуаре. Остальные оттенки можно оставить нейтральными.\n\nДобавь слой. Однотонная открытая куртка выделяет рисунок, если он читается между полами.\n\nПосмотри на комплект в зеркале издалека. Главный акцент должен считываться сразу.\n\n@wornitem",
-    "files": [
-      "media/14/01.jpg",
-      "media/14/02.jpg",
-      "media/14/03.jpg",
-      "media/14/04.jpg",
-      "media/14/05.jpg"
-    ],
-    "thumb": "media/14/thumb.webp",
-    "download": "downloads/WORN-14.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/14/01.jpg",
+          "media/14/02.jpg",
+          "media/14/03.jpg",
+          "media/14/04.jpg",
+          "media/14/05.jpg"
+        ],
+        "previews": [
+          "media/14/thumb.webp",
+          "media/14/02-thumb.webp",
+          "media/14/03-thumb.webp",
+          "media/14/04-thumb.webp",
+          "media/14/05-thumb.webp"
+        ],
+        "thumb": "media/14/thumb.webp",
+        "download": "downloads/WORN-14.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/14/01.jpg",
+          "media/archive/14/02.jpg",
+          "media/archive/14/03.jpg",
+          "media/archive/14/04.jpg",
+          "media/archive/14/05.jpg"
+        ],
+        "previews": [
+          "media/archive/14/thumb.webp",
+          "media/archive/14/02-thumb.webp",
+          "media/archive/14/03-thumb.webp",
+          "media/archive/14/04-thumb.webp",
+          "media/archive/14/05-thumb.webp"
+        ],
+        "thumb": "media/archive/14/thumb.webp",
+        "download": "downloads/WORN-archive-14.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/14/01.jpg",
+          "media/track/14/02.jpg",
+          "media/track/14/03.jpg",
+          "media/track/14/04.jpg",
+          "media/track/14/05.jpg"
+        ],
+        "previews": [
+          "media/track/14/thumb.webp",
+          "media/track/14/02-thumb.webp",
+          "media/track/14/03-thumb.webp",
+          "media/track/14/04-thumb.webp",
+          "media/track/14/05-thumb.webp"
+        ],
+        "thumb": "media/track/14/thumb.webp",
+        "download": "downloads/WORN-track-14.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/99"
     ]
@@ -529,15 +1187,62 @@
     "close": "Температуру определяют ткань и слои. Начни с одежды, которая уже есть.",
     "photo": "styling",
     "caption": "Одна куртка, три сезона\n\nСобирай погоду слоями и оставляй место для движения.\n\nВесна. Надень с футболкой и прямыми джинсами. Для прохладного утра добавь тонкий слой.\n\nПрохладное лето. Возьми лёгкую куртку поверх простого образа. Проверь, удобно ли носить её расстёгнутой.\n\nОсень. Добавь свитшот. Перед покупкой сравни ширину куртки с тем комплектом, который будешь носить.\n\nТемпературу определяют ткань и слои. Начни с одежды, которая уже есть.\n\n@wornitem",
-    "files": [
-      "media/15/01.jpg",
-      "media/15/02.jpg",
-      "media/15/03.jpg",
-      "media/15/04.jpg",
-      "media/15/05.jpg"
-    ],
-    "thumb": "media/15/thumb.webp",
-    "download": "downloads/WORN-15.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/15/01.jpg",
+          "media/15/02.jpg",
+          "media/15/03.jpg",
+          "media/15/04.jpg",
+          "media/15/05.jpg"
+        ],
+        "previews": [
+          "media/15/thumb.webp",
+          "media/15/02-thumb.webp",
+          "media/15/03-thumb.webp",
+          "media/15/04-thumb.webp",
+          "media/15/05-thumb.webp"
+        ],
+        "thumb": "media/15/thumb.webp",
+        "download": "downloads/WORN-15.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/15/01.jpg",
+          "media/archive/15/02.jpg",
+          "media/archive/15/03.jpg",
+          "media/archive/15/04.jpg",
+          "media/archive/15/05.jpg"
+        ],
+        "previews": [
+          "media/archive/15/thumb.webp",
+          "media/archive/15/02-thumb.webp",
+          "media/archive/15/03-thumb.webp",
+          "media/archive/15/04-thumb.webp",
+          "media/archive/15/05-thumb.webp"
+        ],
+        "thumb": "media/archive/15/thumb.webp",
+        "download": "downloads/WORN-archive-15.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/15/01.jpg",
+          "media/track/15/02.jpg",
+          "media/track/15/03.jpg",
+          "media/track/15/04.jpg",
+          "media/track/15/05.jpg"
+        ],
+        "previews": [
+          "media/track/15/thumb.webp",
+          "media/track/15/02-thumb.webp",
+          "media/track/15/03-thumb.webp",
+          "media/track/15/04-thumb.webp",
+          "media/track/15/05-thumb.webp"
+        ],
+        "thumb": "media/track/15/thumb.webp",
+        "download": "downloads/WORN-track-15.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/104"
     ]
@@ -565,15 +1270,62 @@
     "close": "Нужны правила WORN? Открой раздел «Возврат» на сайте перед заказом.",
     "photo": "process",
     "caption": "Первые сутки с вещью\n\nЧто проверить после получения.\n\nСверь с карточкой. Осмотри ткань при дневном свете. Проверь замеры, застёжки и оговорённые следы.\n\nНайди инструкцию. Сначала посмотри на ярлык. Деликатный материал может требовать отдельного ухода.\n\nСними бирку только потом. Пока решаешь, подходит ли вещь, придерживайся условий продавца и сохраняй комплект.\n\nНужны правила WORN? Открой раздел «Возврат» на сайте перед заказом.\n\n@wornitem",
-    "files": [
-      "media/16/01.jpg",
-      "media/16/02.jpg",
-      "media/16/03.jpg",
-      "media/16/04.jpg",
-      "media/16/05.jpg"
-    ],
-    "thumb": "media/16/thumb.webp",
-    "download": "downloads/WORN-16.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/16/01.jpg",
+          "media/16/02.jpg",
+          "media/16/03.jpg",
+          "media/16/04.jpg",
+          "media/16/05.jpg"
+        ],
+        "previews": [
+          "media/16/thumb.webp",
+          "media/16/02-thumb.webp",
+          "media/16/03-thumb.webp",
+          "media/16/04-thumb.webp",
+          "media/16/05-thumb.webp"
+        ],
+        "thumb": "media/16/thumb.webp",
+        "download": "downloads/WORN-16.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/16/01.jpg",
+          "media/archive/16/02.jpg",
+          "media/archive/16/03.jpg",
+          "media/archive/16/04.jpg",
+          "media/archive/16/05.jpg"
+        ],
+        "previews": [
+          "media/archive/16/thumb.webp",
+          "media/archive/16/02-thumb.webp",
+          "media/archive/16/03-thumb.webp",
+          "media/archive/16/04-thumb.webp",
+          "media/archive/16/05-thumb.webp"
+        ],
+        "thumb": "media/archive/16/thumb.webp",
+        "download": "downloads/WORN-archive-16.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/16/01.jpg",
+          "media/track/16/02.jpg",
+          "media/track/16/03.jpg",
+          "media/track/16/04.jpg",
+          "media/track/16/05.jpg"
+        ],
+        "previews": [
+          "media/track/16/thumb.webp",
+          "media/track/16/02-thumb.webp",
+          "media/track/16/03-thumb.webp",
+          "media/track/16/04-thumb.webp",
+          "media/track/16/05-thumb.webp"
+        ],
+        "thumb": "media/track/16/thumb.webp",
+        "download": "downloads/WORN-track-16.zip"
+      }
+    },
     "sources": []
   },
   {
@@ -599,15 +1351,62 @@
     "close": "Сохрани ярлык и ориентируйся на него при каждой стирке.",
     "photo": "care",
     "caption": "Как стирать вещь с принтом\n\nСохрани поверхность рисунка при обычном уходе.\n\nНачни с ярлыка. Сверь разрешённый режим и сушку. Для старого рисунка состояние печати тоже важно.\n\nВыверни вещь. Если ярлык допускает стирку, разворот принтом внутрь уменьшает прямой контакт с другими вещами.\n\nСледи за нагревом. Не прикладывай горячий утюг прямо к рисунку. Режим выбирай по инструкции производителя.\n\nСохрани ярлык и ориентируйся на него при каждой стирке.\n\n@wornitem",
-    "files": [
-      "media/17/01.jpg",
-      "media/17/02.jpg",
-      "media/17/03.jpg",
-      "media/17/04.jpg",
-      "media/17/05.jpg"
-    ],
-    "thumb": "media/17/thumb.webp",
-    "download": "downloads/WORN-17.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/17/01.jpg",
+          "media/17/02.jpg",
+          "media/17/03.jpg",
+          "media/17/04.jpg",
+          "media/17/05.jpg"
+        ],
+        "previews": [
+          "media/17/thumb.webp",
+          "media/17/02-thumb.webp",
+          "media/17/03-thumb.webp",
+          "media/17/04-thumb.webp",
+          "media/17/05-thumb.webp"
+        ],
+        "thumb": "media/17/thumb.webp",
+        "download": "downloads/WORN-17.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/17/01.jpg",
+          "media/archive/17/02.jpg",
+          "media/archive/17/03.jpg",
+          "media/archive/17/04.jpg",
+          "media/archive/17/05.jpg"
+        ],
+        "previews": [
+          "media/archive/17/thumb.webp",
+          "media/archive/17/02-thumb.webp",
+          "media/archive/17/03-thumb.webp",
+          "media/archive/17/04-thumb.webp",
+          "media/archive/17/05-thumb.webp"
+        ],
+        "thumb": "media/archive/17/thumb.webp",
+        "download": "downloads/WORN-archive-17.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/17/01.jpg",
+          "media/track/17/02.jpg",
+          "media/track/17/03.jpg",
+          "media/track/17/04.jpg",
+          "media/track/17/05.jpg"
+        ],
+        "previews": [
+          "media/track/17/thumb.webp",
+          "media/track/17/02-thumb.webp",
+          "media/track/17/03-thumb.webp",
+          "media/track/17/04-thumb.webp",
+          "media/track/17/05-thumb.webp"
+        ],
+        "thumb": "media/track/17/thumb.webp",
+        "download": "downloads/WORN-track-17.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/99"
     ]
@@ -635,15 +1434,62 @@
     "close": "Не всякий след носки требует исправления. Реши, нравится ли тебе фактура вещи.",
     "photo": "condition",
     "caption": "Катышки: где и почему\n\nМаленький эффект трения на ткани.\n\nЗоны трения. Под руками и под ремнём сумки волокна могут сваливаться быстрее.\n\nСмотри на основу. Структура полотна под катышками важнее их количества. Ищи вытянутые нити и истончение.\n\nПроверь инструмент. Если хочешь снять катышки, начни с маленького незаметного участка и учитывай тип ткани.\n\nНе всякий след носки требует исправления. Реши, нравится ли тебе фактура вещи.\n\n@wornitem",
-    "files": [
-      "media/18/01.jpg",
-      "media/18/02.jpg",
-      "media/18/03.jpg",
-      "media/18/04.jpg",
-      "media/18/05.jpg"
-    ],
-    "thumb": "media/18/thumb.webp",
-    "download": "downloads/WORN-18.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/18/01.jpg",
+          "media/18/02.jpg",
+          "media/18/03.jpg",
+          "media/18/04.jpg",
+          "media/18/05.jpg"
+        ],
+        "previews": [
+          "media/18/thumb.webp",
+          "media/18/02-thumb.webp",
+          "media/18/03-thumb.webp",
+          "media/18/04-thumb.webp",
+          "media/18/05-thumb.webp"
+        ],
+        "thumb": "media/18/thumb.webp",
+        "download": "downloads/WORN-18.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/18/01.jpg",
+          "media/archive/18/02.jpg",
+          "media/archive/18/03.jpg",
+          "media/archive/18/04.jpg",
+          "media/archive/18/05.jpg"
+        ],
+        "previews": [
+          "media/archive/18/thumb.webp",
+          "media/archive/18/02-thumb.webp",
+          "media/archive/18/03-thumb.webp",
+          "media/archive/18/04-thumb.webp",
+          "media/archive/18/05-thumb.webp"
+        ],
+        "thumb": "media/archive/18/thumb.webp",
+        "download": "downloads/WORN-archive-18.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/18/01.jpg",
+          "media/track/18/02.jpg",
+          "media/track/18/03.jpg",
+          "media/track/18/04.jpg",
+          "media/track/18/05.jpg"
+        ],
+        "previews": [
+          "media/track/18/thumb.webp",
+          "media/track/18/02-thumb.webp",
+          "media/track/18/03-thumb.webp",
+          "media/track/18/04-thumb.webp",
+          "media/track/18/05-thumb.webp"
+        ],
+        "thumb": "media/track/18/thumb.webp",
+        "download": "downloads/WORN-track-18.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/94?single"
     ]
@@ -671,15 +1517,62 @@
     "close": "На длинное хранение складывай вещи свободно, без сильного давления сверху.",
     "photo": "care",
     "caption": "Хранение свитшота\n\nКак не растянуть плечи между выходами.\n\nСложи тяжёлое. Плотный свитшот лучше складывать, если плечи деформируются на вешалке.\n\nУбери сухим. Дай вещи полностью высохнуть по инструкции. Влажное полотно легко ложится складками.\n\nРасправь манжеты. Не подкручивай их в плотные жгуты. Перегибы дольше держатся на плотной ткани.\n\nНа длинное хранение складывай вещи свободно, без сильного давления сверху.\n\n@wornitem",
-    "files": [
-      "media/19/01.jpg",
-      "media/19/02.jpg",
-      "media/19/03.jpg",
-      "media/19/04.jpg",
-      "media/19/05.jpg"
-    ],
-    "thumb": "media/19/thumb.webp",
-    "download": "downloads/WORN-19.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/19/01.jpg",
+          "media/19/02.jpg",
+          "media/19/03.jpg",
+          "media/19/04.jpg",
+          "media/19/05.jpg"
+        ],
+        "previews": [
+          "media/19/thumb.webp",
+          "media/19/02-thumb.webp",
+          "media/19/03-thumb.webp",
+          "media/19/04-thumb.webp",
+          "media/19/05-thumb.webp"
+        ],
+        "thumb": "media/19/thumb.webp",
+        "download": "downloads/WORN-19.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/19/01.jpg",
+          "media/archive/19/02.jpg",
+          "media/archive/19/03.jpg",
+          "media/archive/19/04.jpg",
+          "media/archive/19/05.jpg"
+        ],
+        "previews": [
+          "media/archive/19/thumb.webp",
+          "media/archive/19/02-thumb.webp",
+          "media/archive/19/03-thumb.webp",
+          "media/archive/19/04-thumb.webp",
+          "media/archive/19/05-thumb.webp"
+        ],
+        "thumb": "media/archive/19/thumb.webp",
+        "download": "downloads/WORN-archive-19.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/19/01.jpg",
+          "media/track/19/02.jpg",
+          "media/track/19/03.jpg",
+          "media/track/19/04.jpg",
+          "media/track/19/05.jpg"
+        ],
+        "previews": [
+          "media/track/19/thumb.webp",
+          "media/track/19/02-thumb.webp",
+          "media/track/19/03-thumb.webp",
+          "media/track/19/04-thumb.webp",
+          "media/track/19/05-thumb.webp"
+        ],
+        "thumb": "media/track/19/thumb.webp",
+        "download": "downloads/WORN-track-19.zip"
+      }
+    },
     "sources": []
   },
   {
@@ -705,15 +1598,62 @@
     "close": "Если важен оттенок, проси кадр у окна рядом с нейтральной вещью.",
     "photo": "condition",
     "caption": "Тёмная ткань и свет\n\nПочему фото чёрной вещи могут отличаться.\n\nСравни условия. Прямое солнце и комнатная лампа по-разному показывают выцветание.\n\nПосмотри изнутри. Сравнение с внутренней стороной помогает увидеть изменение тона, если ткань одинаковая.\n\nОцени в комплекте. Графитовый оттенок может работать с чёрными брюками за счёт отличия по фактуре.\n\nЕсли важен оттенок, проси кадр у окна рядом с нейтральной вещью.\n\n@wornitem",
-    "files": [
-      "media/20/01.jpg",
-      "media/20/02.jpg",
-      "media/20/03.jpg",
-      "media/20/04.jpg",
-      "media/20/05.jpg"
-    ],
-    "thumb": "media/20/thumb.webp",
-    "download": "downloads/WORN-20.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/20/01.jpg",
+          "media/20/02.jpg",
+          "media/20/03.jpg",
+          "media/20/04.jpg",
+          "media/20/05.jpg"
+        ],
+        "previews": [
+          "media/20/thumb.webp",
+          "media/20/02-thumb.webp",
+          "media/20/03-thumb.webp",
+          "media/20/04-thumb.webp",
+          "media/20/05-thumb.webp"
+        ],
+        "thumb": "media/20/thumb.webp",
+        "download": "downloads/WORN-20.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/20/01.jpg",
+          "media/archive/20/02.jpg",
+          "media/archive/20/03.jpg",
+          "media/archive/20/04.jpg",
+          "media/archive/20/05.jpg"
+        ],
+        "previews": [
+          "media/archive/20/thumb.webp",
+          "media/archive/20/02-thumb.webp",
+          "media/archive/20/03-thumb.webp",
+          "media/archive/20/04-thumb.webp",
+          "media/archive/20/05-thumb.webp"
+        ],
+        "thumb": "media/archive/20/thumb.webp",
+        "download": "downloads/WORN-archive-20.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/20/01.jpg",
+          "media/track/20/02.jpg",
+          "media/track/20/03.jpg",
+          "media/track/20/04.jpg",
+          "media/track/20/05.jpg"
+        ],
+        "previews": [
+          "media/track/20/thumb.webp",
+          "media/track/20/02-thumb.webp",
+          "media/track/20/03-thumb.webp",
+          "media/track/20/04-thumb.webp",
+          "media/track/20/05-thumb.webp"
+        ],
+        "thumb": "media/track/20/thumb.webp",
+        "download": "downloads/WORN-track-20.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/100",
       "https://t.me/wornitem/86?single"
@@ -742,15 +1682,62 @@
     "close": "Начни с каталога WORN. Ссылка — wornitem.netlify.app.",
     "photo": "process",
     "caption": "Как заказать в WORN\n\nПуть от карточки до отправки.\n\nВыбери. Открой карточку, сравни замеры и посмотри крупные фото.\n\nНапиши. Перейди в Telegram через карточку. Уточни наличие и удобную доставку.\n\nПодтверди детали. Согласуй стоимость отправки и способ получения. WORN отправляет из Саратова.\n\nНачни с каталога WORN. Ссылка — wornitem.netlify.app.\n\n@wornitem",
-    "files": [
-      "media/21/01.jpg",
-      "media/21/02.jpg",
-      "media/21/03.jpg",
-      "media/21/04.jpg",
-      "media/21/05.jpg"
-    ],
-    "thumb": "media/21/thumb.webp",
-    "download": "downloads/WORN-21.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/21/01.jpg",
+          "media/21/02.jpg",
+          "media/21/03.jpg",
+          "media/21/04.jpg",
+          "media/21/05.jpg"
+        ],
+        "previews": [
+          "media/21/thumb.webp",
+          "media/21/02-thumb.webp",
+          "media/21/03-thumb.webp",
+          "media/21/04-thumb.webp",
+          "media/21/05-thumb.webp"
+        ],
+        "thumb": "media/21/thumb.webp",
+        "download": "downloads/WORN-21.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/21/01.jpg",
+          "media/archive/21/02.jpg",
+          "media/archive/21/03.jpg",
+          "media/archive/21/04.jpg",
+          "media/archive/21/05.jpg"
+        ],
+        "previews": [
+          "media/archive/21/thumb.webp",
+          "media/archive/21/02-thumb.webp",
+          "media/archive/21/03-thumb.webp",
+          "media/archive/21/04-thumb.webp",
+          "media/archive/21/05-thumb.webp"
+        ],
+        "thumb": "media/archive/21/thumb.webp",
+        "download": "downloads/WORN-archive-21.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/21/01.jpg",
+          "media/track/21/02.jpg",
+          "media/track/21/03.jpg",
+          "media/track/21/04.jpg",
+          "media/track/21/05.jpg"
+        ],
+        "previews": [
+          "media/track/21/thumb.webp",
+          "media/track/21/02-thumb.webp",
+          "media/track/21/03-thumb.webp",
+          "media/track/21/04-thumb.webp",
+          "media/track/21/05-thumb.webp"
+        ],
+        "thumb": "media/track/21/thumb.webp",
+        "download": "downloads/WORN-track-21.zip"
+      }
+    },
     "sources": []
   },
   {
@@ -776,15 +1763,62 @@
     "close": "Если вещь подошла по замерам, открой её карточку и напиши в Telegram.",
     "photo": "tg-92-06.jpg",
     "caption": "Прочитай карточку за минуту\n\nРазбираем четыре поля, которые меняют выбор.\n\nРазмер. Сначала буква на бирке, затем реальные замеры. Их удобнее сравнить с одеждой из шкафа.\n\nСостояние. Прочитай уточнения к оценке. При необходимости попроси фото этой зоны.\n\nСтатус и цена. Лот может быть уже продан. Перед заказом сверяй состояние карточки и сумму в переписке.\n\nЕсли вещь подошла по замерам, открой её карточку и напиши в Telegram.\n\n@wornitem",
-    "files": [
-      "media/22/01.jpg",
-      "media/22/02.jpg",
-      "media/22/03.jpg",
-      "media/22/04.jpg",
-      "media/22/05.jpg"
-    ],
-    "thumb": "media/22/thumb.webp",
-    "download": "downloads/WORN-22.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/22/01.jpg",
+          "media/22/02.jpg",
+          "media/22/03.jpg",
+          "media/22/04.jpg",
+          "media/22/05.jpg"
+        ],
+        "previews": [
+          "media/22/thumb.webp",
+          "media/22/02-thumb.webp",
+          "media/22/03-thumb.webp",
+          "media/22/04-thumb.webp",
+          "media/22/05-thumb.webp"
+        ],
+        "thumb": "media/22/thumb.webp",
+        "download": "downloads/WORN-22.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/22/01.jpg",
+          "media/archive/22/02.jpg",
+          "media/archive/22/03.jpg",
+          "media/archive/22/04.jpg",
+          "media/archive/22/05.jpg"
+        ],
+        "previews": [
+          "media/archive/22/thumb.webp",
+          "media/archive/22/02-thumb.webp",
+          "media/archive/22/03-thumb.webp",
+          "media/archive/22/04-thumb.webp",
+          "media/archive/22/05-thumb.webp"
+        ],
+        "thumb": "media/archive/22/thumb.webp",
+        "download": "downloads/WORN-archive-22.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/22/01.jpg",
+          "media/track/22/02.jpg",
+          "media/track/22/03.jpg",
+          "media/track/22/04.jpg",
+          "media/track/22/05.jpg"
+        ],
+        "previews": [
+          "media/track/22/thumb.webp",
+          "media/track/22/02-thumb.webp",
+          "media/track/22/03-thumb.webp",
+          "media/track/22/04-thumb.webp",
+          "media/track/22/05-thumb.webp"
+        ],
+        "thumb": "media/track/22/thumb.webp",
+        "download": "downloads/WORN-track-22.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/92?single",
       "https://t.me/wornitem/94?single"
@@ -813,15 +1847,62 @@
     "close": "Сохрани шаблон: «Привет, интересует [лот]. Он ещё в наличии?»",
     "photo": "process",
     "caption": "Что спросить у продавца\n\nТри вопроса вместо длинной переписки.\n\nЕсть ли в наличии?. Назови модель или артикул, особенно если пришёл из старого поста.\n\nКак снят замер?. Например, от плечевого шва или от горловины. Так проще сравнить размеры.\n\nМожно фото детали?. Укажи конкретную точку: манжета, низ молнии, пятно или бирка.\n\nСохрани шаблон: «Привет, интересует [лот]. Он ещё в наличии?»\n\n@wornitem",
-    "files": [
-      "media/23/01.jpg",
-      "media/23/02.jpg",
-      "media/23/03.jpg",
-      "media/23/04.jpg",
-      "media/23/05.jpg"
-    ],
-    "thumb": "media/23/thumb.webp",
-    "download": "downloads/WORN-23.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/23/01.jpg",
+          "media/23/02.jpg",
+          "media/23/03.jpg",
+          "media/23/04.jpg",
+          "media/23/05.jpg"
+        ],
+        "previews": [
+          "media/23/thumb.webp",
+          "media/23/02-thumb.webp",
+          "media/23/03-thumb.webp",
+          "media/23/04-thumb.webp",
+          "media/23/05-thumb.webp"
+        ],
+        "thumb": "media/23/thumb.webp",
+        "download": "downloads/WORN-23.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/23/01.jpg",
+          "media/archive/23/02.jpg",
+          "media/archive/23/03.jpg",
+          "media/archive/23/04.jpg",
+          "media/archive/23/05.jpg"
+        ],
+        "previews": [
+          "media/archive/23/thumb.webp",
+          "media/archive/23/02-thumb.webp",
+          "media/archive/23/03-thumb.webp",
+          "media/archive/23/04-thumb.webp",
+          "media/archive/23/05-thumb.webp"
+        ],
+        "thumb": "media/archive/23/thumb.webp",
+        "download": "downloads/WORN-archive-23.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/23/01.jpg",
+          "media/track/23/02.jpg",
+          "media/track/23/03.jpg",
+          "media/track/23/04.jpg",
+          "media/track/23/05.jpg"
+        ],
+        "previews": [
+          "media/track/23/thumb.webp",
+          "media/track/23/02-thumb.webp",
+          "media/track/23/03-thumb.webp",
+          "media/track/23/04-thumb.webp",
+          "media/track/23/05-thumb.webp"
+        ],
+        "thumb": "media/track/23/thumb.webp",
+        "download": "downloads/WORN-track-23.zip"
+      }
+    },
     "sources": []
   },
   {
@@ -847,15 +1928,62 @@
     "close": "Понравилась вещь? Проверяй статус в каталоге и уточняй наличие в Telegram.",
     "photo": "tg-101-15.jpg",
     "caption": "Почему вещи в одном экземпляре\n\nЧто означает подборка WORN для покупателя.\n\nОдин лот. В карточке описана конкретная вещь: её состояние, размер и замеры.\n\nПроданный лот. Если его забрали, похожую вещь удобнее искать по типу и посадке.\n\nТвоя опора. Заранее запиши параметры подходящего верха. Они помогут быстро смотреть новые лоты.\n\nПонравилась вещь? Проверяй статус в каталоге и уточняй наличие в Telegram.\n\n@wornitem",
-    "files": [
-      "media/24/01.jpg",
-      "media/24/02.jpg",
-      "media/24/03.jpg",
-      "media/24/04.jpg",
-      "media/24/05.jpg"
-    ],
-    "thumb": "media/24/thumb.webp",
-    "download": "downloads/WORN-24.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/24/01.jpg",
+          "media/24/02.jpg",
+          "media/24/03.jpg",
+          "media/24/04.jpg",
+          "media/24/05.jpg"
+        ],
+        "previews": [
+          "media/24/thumb.webp",
+          "media/24/02-thumb.webp",
+          "media/24/03-thumb.webp",
+          "media/24/04-thumb.webp",
+          "media/24/05-thumb.webp"
+        ],
+        "thumb": "media/24/thumb.webp",
+        "download": "downloads/WORN-24.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/24/01.jpg",
+          "media/archive/24/02.jpg",
+          "media/archive/24/03.jpg",
+          "media/archive/24/04.jpg",
+          "media/archive/24/05.jpg"
+        ],
+        "previews": [
+          "media/archive/24/thumb.webp",
+          "media/archive/24/02-thumb.webp",
+          "media/archive/24/03-thumb.webp",
+          "media/archive/24/04-thumb.webp",
+          "media/archive/24/05-thumb.webp"
+        ],
+        "thumb": "media/archive/24/thumb.webp",
+        "download": "downloads/WORN-archive-24.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/24/01.jpg",
+          "media/track/24/02.jpg",
+          "media/track/24/03.jpg",
+          "media/track/24/04.jpg",
+          "media/track/24/05.jpg"
+        ],
+        "previews": [
+          "media/track/24/thumb.webp",
+          "media/track/24/02-thumb.webp",
+          "media/track/24/03-thumb.webp",
+          "media/track/24/04-thumb.webp",
+          "media/track/24/05-thumb.webp"
+        ],
+        "thumb": "media/track/24/thumb.webp",
+        "download": "downloads/WORN-track-24.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/101",
       "https://t.me/wornitem/103"
@@ -884,15 +2012,62 @@
     "close": "Запроси один конкретный кадр. Так быстрее получишь нужный ответ.",
     "photo": "measure",
     "caption": "Фото, которые стоит запросить\n\nКогда одной карточки мало.\n\nСвет без фильтра. Полезен для тёмных тканей, следов выцветания и спорного оттенка.\n\nМерка в кадре. Попроси показать начало и конец ленты, если между двумя размерами не можешь выбрать.\n\nДеталь рядом с масштабом. Линейка или ровный шов помогают оценить реальный размер следа.\n\nЗапроси один конкретный кадр. Так быстрее получишь нужный ответ.\n\n@wornitem",
-    "files": [
-      "media/25/01.jpg",
-      "media/25/02.jpg",
-      "media/25/03.jpg",
-      "media/25/04.jpg",
-      "media/25/05.jpg"
-    ],
-    "thumb": "media/25/thumb.webp",
-    "download": "downloads/WORN-25.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/25/01.jpg",
+          "media/25/02.jpg",
+          "media/25/03.jpg",
+          "media/25/04.jpg",
+          "media/25/05.jpg"
+        ],
+        "previews": [
+          "media/25/thumb.webp",
+          "media/25/02-thumb.webp",
+          "media/25/03-thumb.webp",
+          "media/25/04-thumb.webp",
+          "media/25/05-thumb.webp"
+        ],
+        "thumb": "media/25/thumb.webp",
+        "download": "downloads/WORN-25.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/25/01.jpg",
+          "media/archive/25/02.jpg",
+          "media/archive/25/03.jpg",
+          "media/archive/25/04.jpg",
+          "media/archive/25/05.jpg"
+        ],
+        "previews": [
+          "media/archive/25/thumb.webp",
+          "media/archive/25/02-thumb.webp",
+          "media/archive/25/03-thumb.webp",
+          "media/archive/25/04-thumb.webp",
+          "media/archive/25/05-thumb.webp"
+        ],
+        "thumb": "media/archive/25/thumb.webp",
+        "download": "downloads/WORN-archive-25.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/25/01.jpg",
+          "media/track/25/02.jpg",
+          "media/track/25/03.jpg",
+          "media/track/25/04.jpg",
+          "media/track/25/05.jpg"
+        ],
+        "previews": [
+          "media/track/25/thumb.webp",
+          "media/track/25/02-thumb.webp",
+          "media/track/25/03-thumb.webp",
+          "media/track/25/04-thumb.webp",
+          "media/track/25/05-thumb.webp"
+        ],
+        "thumb": "media/track/25/thumb.webp",
+        "download": "downloads/WORN-track-25.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/93?single"
     ]
@@ -920,15 +2095,62 @@
     "close": "Выбирай по посадке и состоянию. Если важна эпоха, проверяй её отдельно.",
     "photo": "archive",
     "caption": "Винтаж, ретро, секонд-хенд\n\nТри слова, которые описывают разные вещи.\n\nСеконд-хенд. Говорит о предыдущем использовании или перепродаже вещи. Возраст может быть любым.\n\nРетро. Описывает узнаваемую отсылку к прошлому. Вещь вполне может быть современной.\n\nВинтаж. Связан с возрастом и эпохой вещи. Конкретный год разумно уточнять по источникам.\n\nВыбирай по посадке и состоянию. Если важна эпоха, проверяй её отдельно.\n\n@wornitem",
-    "files": [
-      "media/26/01.jpg",
-      "media/26/02.jpg",
-      "media/26/03.jpg",
-      "media/26/04.jpg",
-      "media/26/05.jpg"
-    ],
-    "thumb": "media/26/thumb.webp",
-    "download": "downloads/WORN-26.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/26/01.jpg",
+          "media/26/02.jpg",
+          "media/26/03.jpg",
+          "media/26/04.jpg",
+          "media/26/05.jpg"
+        ],
+        "previews": [
+          "media/26/thumb.webp",
+          "media/26/02-thumb.webp",
+          "media/26/03-thumb.webp",
+          "media/26/04-thumb.webp",
+          "media/26/05-thumb.webp"
+        ],
+        "thumb": "media/26/thumb.webp",
+        "download": "downloads/WORN-26.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/26/01.jpg",
+          "media/archive/26/02.jpg",
+          "media/archive/26/03.jpg",
+          "media/archive/26/04.jpg",
+          "media/archive/26/05.jpg"
+        ],
+        "previews": [
+          "media/archive/26/thumb.webp",
+          "media/archive/26/02-thumb.webp",
+          "media/archive/26/03-thumb.webp",
+          "media/archive/26/04-thumb.webp",
+          "media/archive/26/05-thumb.webp"
+        ],
+        "thumb": "media/archive/26/thumb.webp",
+        "download": "downloads/WORN-archive-26.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/26/01.jpg",
+          "media/track/26/02.jpg",
+          "media/track/26/03.jpg",
+          "media/track/26/04.jpg",
+          "media/track/26/05.jpg"
+        ],
+        "previews": [
+          "media/track/26/thumb.webp",
+          "media/track/26/02-thumb.webp",
+          "media/track/26/03-thumb.webp",
+          "media/track/26/04-thumb.webp",
+          "media/track/26/05-thumb.webp"
+        ],
+        "thumb": "media/track/26/thumb.webp",
+        "download": "downloads/WORN-track-26.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/98"
     ]
@@ -956,15 +2178,62 @@
     "close": "Хочешь подчеркнуть спортивный верх? Оставь низ простым.",
     "photo": "styling",
     "caption": "Зачем трек-куртке полосы\n\nДетали, по которым читается спортивный крой.\n\nЛиния рукава. Контрастная полоса ведёт взгляд от плеча вниз и выделяет силуэт.\n\nВысокий ворот. Работает как отдельный акцент, особенно у расстёгнутой куртки.\n\nМанжета и низ. Резинки собирают лёгкую ткань. Та же куртка без них выглядит прямее.\n\nХочешь подчеркнуть спортивный верх? Оставь низ простым.\n\n@wornitem",
-    "files": [
-      "media/27/01.jpg",
-      "media/27/02.jpg",
-      "media/27/03.jpg",
-      "media/27/04.jpg",
-      "media/27/05.jpg"
-    ],
-    "thumb": "media/27/thumb.webp",
-    "download": "downloads/WORN-27.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/27/01.jpg",
+          "media/27/02.jpg",
+          "media/27/03.jpg",
+          "media/27/04.jpg",
+          "media/27/05.jpg"
+        ],
+        "previews": [
+          "media/27/thumb.webp",
+          "media/27/02-thumb.webp",
+          "media/27/03-thumb.webp",
+          "media/27/04-thumb.webp",
+          "media/27/05-thumb.webp"
+        ],
+        "thumb": "media/27/thumb.webp",
+        "download": "downloads/WORN-27.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/27/01.jpg",
+          "media/archive/27/02.jpg",
+          "media/archive/27/03.jpg",
+          "media/archive/27/04.jpg",
+          "media/archive/27/05.jpg"
+        ],
+        "previews": [
+          "media/archive/27/thumb.webp",
+          "media/archive/27/02-thumb.webp",
+          "media/archive/27/03-thumb.webp",
+          "media/archive/27/04-thumb.webp",
+          "media/archive/27/05-thumb.webp"
+        ],
+        "thumb": "media/archive/27/thumb.webp",
+        "download": "downloads/WORN-archive-27.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/27/01.jpg",
+          "media/track/27/02.jpg",
+          "media/track/27/03.jpg",
+          "media/track/27/04.jpg",
+          "media/track/27/05.jpg"
+        ],
+        "previews": [
+          "media/track/27/thumb.webp",
+          "media/track/27/02-thumb.webp",
+          "media/track/27/03-thumb.webp",
+          "media/track/27/04-thumb.webp",
+          "media/track/27/05-thumb.webp"
+        ],
+        "thumb": "media/track/27/thumb.webp",
+        "download": "downloads/WORN-track-27.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/101"
     ]
@@ -992,15 +2261,62 @@
     "close": "Если изнанка важна, проси фото изнутри. По лицевой стороне её не всегда видно.",
     "photo": "care",
     "caption": "Толстовка: начёс или петля\n\nИзнанка меняет ощущение от хлопковой вещи.\n\nПетля. На изнанке видны маленькие петельки. Поверхность часто ощущается суше и структурнее.\n\nНачёс. Волокна распушены. Вещь обычно мягче изнутри, а её толщина зависит от самого полотна.\n\nВыбирай по задаче. Для слоя под курткой сравни объём рукава. Для домашней вещи — ощущения от ткани.\n\nЕсли изнанка важна, проси фото изнутри. По лицевой стороне её не всегда видно.\n\n@wornitem",
-    "files": [
-      "media/28/01.jpg",
-      "media/28/02.jpg",
-      "media/28/03.jpg",
-      "media/28/04.jpg",
-      "media/28/05.jpg"
-    ],
-    "thumb": "media/28/thumb.webp",
-    "download": "downloads/WORN-28.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/28/01.jpg",
+          "media/28/02.jpg",
+          "media/28/03.jpg",
+          "media/28/04.jpg",
+          "media/28/05.jpg"
+        ],
+        "previews": [
+          "media/28/thumb.webp",
+          "media/28/02-thumb.webp",
+          "media/28/03-thumb.webp",
+          "media/28/04-thumb.webp",
+          "media/28/05-thumb.webp"
+        ],
+        "thumb": "media/28/thumb.webp",
+        "download": "downloads/WORN-28.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/28/01.jpg",
+          "media/archive/28/02.jpg",
+          "media/archive/28/03.jpg",
+          "media/archive/28/04.jpg",
+          "media/archive/28/05.jpg"
+        ],
+        "previews": [
+          "media/archive/28/thumb.webp",
+          "media/archive/28/02-thumb.webp",
+          "media/archive/28/03-thumb.webp",
+          "media/archive/28/04-thumb.webp",
+          "media/archive/28/05-thumb.webp"
+        ],
+        "thumb": "media/archive/28/thumb.webp",
+        "download": "downloads/WORN-archive-28.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/28/01.jpg",
+          "media/track/28/02.jpg",
+          "media/track/28/03.jpg",
+          "media/track/28/04.jpg",
+          "media/track/28/05.jpg"
+        ],
+        "previews": [
+          "media/track/28/thumb.webp",
+          "media/track/28/02-thumb.webp",
+          "media/track/28/03-thumb.webp",
+          "media/track/28/04-thumb.webp",
+          "media/track/28/05-thumb.webp"
+        ],
+        "thumb": "media/track/28/thumb.webp",
+        "download": "downloads/WORN-track-28.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/106"
     ]
@@ -1028,15 +2344,62 @@
     "close": "В канале WORN встречаются клубные вещи. Проверяй актуальные позиции в каталоге.",
     "photo": "tg-97-11.jpg",
     "caption": "Спортивный архив без фанатства\n\nКак носить клубную вещь в обычной жизни.\n\nВыбери цвет. Клубная деталь работает как часть палитры. Поддержи один её оттенок в остальном образе.\n\nСними шум. Пусть главный логотип или эмблема остаются самым заметным знаком в комплекте.\n\nСверь посадку. Спортивные модели по-разному сидят в плечах и талии. Замеры скажут больше буквы.\n\nВ канале WORN встречаются клубные вещи. Проверяй актуальные позиции в каталоге.\n\n@wornitem",
-    "files": [
-      "media/29/01.jpg",
-      "media/29/02.jpg",
-      "media/29/03.jpg",
-      "media/29/04.jpg",
-      "media/29/05.jpg"
-    ],
-    "thumb": "media/29/thumb.webp",
-    "download": "downloads/WORN-29.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/29/01.jpg",
+          "media/29/02.jpg",
+          "media/29/03.jpg",
+          "media/29/04.jpg",
+          "media/29/05.jpg"
+        ],
+        "previews": [
+          "media/29/thumb.webp",
+          "media/29/02-thumb.webp",
+          "media/29/03-thumb.webp",
+          "media/29/04-thumb.webp",
+          "media/29/05-thumb.webp"
+        ],
+        "thumb": "media/29/thumb.webp",
+        "download": "downloads/WORN-29.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/29/01.jpg",
+          "media/archive/29/02.jpg",
+          "media/archive/29/03.jpg",
+          "media/archive/29/04.jpg",
+          "media/archive/29/05.jpg"
+        ],
+        "previews": [
+          "media/archive/29/thumb.webp",
+          "media/archive/29/02-thumb.webp",
+          "media/archive/29/03-thumb.webp",
+          "media/archive/29/04-thumb.webp",
+          "media/archive/29/05-thumb.webp"
+        ],
+        "thumb": "media/archive/29/thumb.webp",
+        "download": "downloads/WORN-archive-29.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/29/01.jpg",
+          "media/track/29/02.jpg",
+          "media/track/29/03.jpg",
+          "media/track/29/04.jpg",
+          "media/track/29/05.jpg"
+        ],
+        "previews": [
+          "media/track/29/thumb.webp",
+          "media/track/29/02-thumb.webp",
+          "media/track/29/03-thumb.webp",
+          "media/track/29/04-thumb.webp",
+          "media/track/29/05-thumb.webp"
+        ],
+        "thumb": "media/track/29/thumb.webp",
+        "download": "downloads/WORN-track-29.zip"
+      }
+    },
     "sources": [
       "https://t.me/wornitem/97"
     ]
@@ -1064,15 +2427,62 @@
     "close": "Смотреть подборку WORN можно в каталоге и в Telegram @wornitem.",
     "photo": "archive",
     "caption": "Вещь с историей без легенд\n\nКак выбрать из архива спокойно.\n\nНачни с того, что видно. Фотографии, замеры, ярлык и состояние дают основу для оценки.\n\nУточни, что известно. Если точный год неизвестен, попроси отделить проверяемое происхождение от предположений.\n\nПримерь к своему шкафу. Назови два комплекта, с которыми вещь будет работать. Так проще понять, нужна ли она.\n\nСмотреть подборку WORN можно в каталоге и в Telegram @wornitem.\n\n@wornitem",
-    "files": [
-      "media/30/01.jpg",
-      "media/30/02.jpg",
-      "media/30/03.jpg",
-      "media/30/04.jpg",
-      "media/30/05.jpg"
-    ],
-    "thumb": "media/30/thumb.webp",
-    "download": "downloads/WORN-30.zip",
+    "editions": {
+      "worn": {
+        "files": [
+          "media/30/01.jpg",
+          "media/30/02.jpg",
+          "media/30/03.jpg",
+          "media/30/04.jpg",
+          "media/30/05.jpg"
+        ],
+        "previews": [
+          "media/30/thumb.webp",
+          "media/30/02-thumb.webp",
+          "media/30/03-thumb.webp",
+          "media/30/04-thumb.webp",
+          "media/30/05-thumb.webp"
+        ],
+        "thumb": "media/30/thumb.webp",
+        "download": "downloads/WORN-30.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/30/01.jpg",
+          "media/archive/30/02.jpg",
+          "media/archive/30/03.jpg",
+          "media/archive/30/04.jpg",
+          "media/archive/30/05.jpg"
+        ],
+        "previews": [
+          "media/archive/30/thumb.webp",
+          "media/archive/30/02-thumb.webp",
+          "media/archive/30/03-thumb.webp",
+          "media/archive/30/04-thumb.webp",
+          "media/archive/30/05-thumb.webp"
+        ],
+        "thumb": "media/archive/30/thumb.webp",
+        "download": "downloads/WORN-archive-30.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/30/01.jpg",
+          "media/track/30/02.jpg",
+          "media/track/30/03.jpg",
+          "media/track/30/04.jpg",
+          "media/track/30/05.jpg"
+        ],
+        "previews": [
+          "media/track/30/thumb.webp",
+          "media/track/30/02-thumb.webp",
+          "media/track/30/03-thumb.webp",
+          "media/track/30/04-thumb.webp",
+          "media/track/30/05-thumb.webp"
+        ],
+        "thumb": "media/track/30/thumb.webp",
+        "download": "downloads/WORN-track-30.zip"
+      }
+    },
     "sources": []
   }
 ]

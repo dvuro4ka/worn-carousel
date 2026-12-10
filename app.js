@@ -13,11 +13,17 @@ const copyCaption = document.getElementById("copy-caption");
 const slideCount = document.getElementById("slide-count");
 const copyStatus = document.getElementById("copy-status");
 const archiveNote = document.getElementById("archive-note");
+const galleryEditions = document.getElementById("gallery-editions");
+const viewerEditions = document.getElementById("viewer-editions");
+const editions = new Map([["worn", "WORN"], ["archive", "Архив"], ["track", "Спорт"]]);
 const pageSize = 12;
 let posts = [];
 let picked = "all";
+let galleryEdition = "worn";
+let viewingEdition = "worn";
 let page = 1;
 let opened = null;
+let openHash = "";
 let slideIndex = 0;
 let trigger = null;
 let touchStart = null;
@@ -42,7 +48,7 @@ function coverImage(path, alt, loading = "lazy") {
 
 function formatTitle(post, index) {
   if (index === 0) return post.title;
-  if (index === post.files.length - 1) return "На заметку. " + post.close;
+  if (index === 4) return "На заметку. " + post.close;
   return post.steps[index - 1][0] + ". " + post.steps[index - 1][1];
 }
 
@@ -51,7 +57,7 @@ function card(post) {
   button.type = "button";
   button.dataset.deck = post.id;
   const picture = node("span", "deck__picture");
-  picture.append(coverImage(post.thumb, "", "eager"));
+  picture.append(coverImage(post.editions[galleryEdition].thumb, "", "eager"));
   const meta = node("span", "deck__meta");
   const content = node("span");
   content.append(node("span", "deck__label", post.category), node("span", "deck__title", post.title));
@@ -102,25 +108,81 @@ function buildFilters(groups) {
   }
 }
 
+function markEdition(container, value) {
+  for (const button of container.children) button.setAttribute("aria-pressed", String(button.dataset.edition === value));
+}
+
+function buildEditions(container, select) {
+  for (const [id, title] of editions) {
+    const option = node("button", "edition");
+    option.type = "button";
+    option.dataset.edition = id;
+    const swatch = node("span", "edition__swatch");
+    swatch.setAttribute("aria-hidden", "true");
+    option.append(swatch, node("span", null, title));
+    option.addEventListener("click", () => select(id));
+    container.append(option);
+  }
+  markEdition(container, "worn");
+}
+
+function selectGalleryEdition(id) {
+  galleryEdition = id;
+  markEdition(galleryEditions, id);
+  const all = document.getElementById("download-all");
+  all.href = id === "worn" ? "downloads/WORN-all.zip" : "downloads/WORN-" + id + "-all.zip";
+  all.setAttribute("aria-label", "Скачать все в оформлении «" + editions.get(id) + "»");
+  updateGrid();
+}
+
+function route() {
+  const parts = /^#deck-(\d{2})(?:-(archive|track))?$/.exec(location.hash);
+  return parts ? {post: posts.find(post => post.id === parts[1]), edition: parts[2] || "worn"} : {};
+}
+
 function showSlide(index) {
-  if (!opened || index < 0 || index >= opened.files.length) return;
+  if (!opened) return;
+  const version = opened.editions[viewingEdition];
+  if (index < 0 || index >= version.files.length) return;
   slideIndex = index;
-  slide.src = opened.files[index];
+  slide.src = version.files[index];
   slide.alt = formatTitle(opened, index);
-  slideCount.value = (index + 1) + " из " + opened.files.length;
+  slideCount.value = (index + 1) + " из " + version.files.length;
   previous.disabled = index === 0;
-  next.disabled = index === opened.files.length - 1;
-  document.getElementById("one-slide").href = opened.files[index];
-  document.getElementById("one-slide").download = "WORN-" + opened.id + "-" + String(index + 1).padStart(2, "0") + ".jpg";
+  next.disabled = index === version.files.length - 1;
+  document.getElementById("one-slide").href = version.files[index];
+  const editionPart = viewingEdition === "worn" ? "" : viewingEdition + "-";
+  document.getElementById("one-slide").download = "WORN-" + editionPart + opened.id + "-" + String(index + 1).padStart(2, "0") + ".jpg";
   Array.from(thumbs.children).forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
 }
 
-function openPost(post, source) {
+function selectViewerEdition(id) {
+  if (!opened) return;
+  viewingEdition = id;
+  markEdition(viewerEditions, id);
+  const version = opened.editions[id];
+  const download = document.getElementById("download");
+  download.href = version.download;
+  download.setAttribute("aria-label", "Скачать серию в оформлении «" + editions.get(id) + "»");
+  thumbs.replaceChildren(...(version.previews || version.files).map((file, i) => {
+    const button = node("button");
+    button.type = "button";
+    button.setAttribute("aria-label", "Слайд " + (i + 1));
+    button.append(coverImage(i === 0 ? version.thumb : file, "", "eager"));
+    button.addEventListener("click", () => showSlide(i));
+    return button;
+  }));
+  showSlide(slideIndex);
+  openHash = "#deck-" + opened.id + (id === "worn" ? "" : "-" + id);
+  history.replaceState(null, "", openHash);
+}
+
+function openPost(post, source, edition = galleryEdition) {
   opened = post;
+  slideIndex = 0;
   trigger = source;
   document.getElementById("viewer-title").textContent = post.title;
   document.getElementById("viewer-category").textContent = post.category;
-  document.getElementById("download").href = post.download;
   caption.textContent = post.caption;
   copyCaption.textContent = "Скопировать";
   copyStatus.textContent = "";
@@ -134,20 +196,11 @@ function openPost(post, source) {
       archiveNote.append(link);
     }
   }
-  thumbs.replaceChildren(...post.files.map((file, i) => {
-    const button = node("button");
-    button.type = "button";
-    button.setAttribute("aria-label", "Слайд " + (i + 1));
-    button.append(coverImage(i === 0 ? post.thumb : file, ""));
-    button.addEventListener("click", () => showSlide(i));
-    return button;
-  }));
-  showSlide(0);
+  selectViewerEdition(edition);
   if (!viewer.open) viewer.showModal();
   viewer.scrollTop = 0;
   closeViewer.focus();
   document.body.style.overflow = "hidden";
-  history.replaceState(null, "", "#deck-" + post.id);
 }
 
 previous.addEventListener("click", () => showSlide(slideIndex - 1));
@@ -155,16 +208,19 @@ next.addEventListener("click", () => showSlide(slideIndex + 1));
 closeViewer.addEventListener("click", () => viewer.close());
 viewer.addEventListener("click", event => { if (event.target === viewer) viewer.close(); });
 viewer.addEventListener("close", () => {
+  if (viewer.open) return;
   document.body.style.overflow = "";
-  if (location.hash.startsWith("#deck-")) history.replaceState(null, "", location.pathname + location.search + "#content");
+  if (location.hash === openHash) history.replaceState(null, "", location.pathname + location.search + "#content");
   trigger?.focus();
   opened = null;
+  openHash = "";
   trigger = null;
 });
 window.addEventListener("hashchange", () => {
-  const direct = posts.find(post => location.hash === "#deck-" + post.id);
-  if (direct && direct !== opened) openPost(direct, null);
-  else if (!direct && viewer.open) viewer.close();
+  const direct = route();
+  if (direct.post && direct.post !== opened) openPost(direct.post, null, direct.edition);
+  else if (direct.post && direct.edition !== viewingEdition) selectViewerEdition(direct.edition);
+  else if (!direct.post && viewer.open) viewer.close();
 });
 viewer.addEventListener("keydown", event => {
   if (event.key === "ArrowLeft") { event.preventDefault(); showSlide(slideIndex - 1); }
@@ -208,9 +264,11 @@ try {
   const keys = [...groups.keys()];
   posts = [...records].sort((a, b) => ((Number(a.id) - 1) % 5) * 6 + keys.indexOf(a.group) - ((Number(b.id) - 1) % 5) * 6 - keys.indexOf(b.group));
   buildFilters(groups);
-  updateGrid();
-  const direct = posts.find(post => location.hash === "#deck-" + post.id);
-  if (direct) openPost(direct, null);
+  buildEditions(galleryEditions, selectGalleryEdition);
+  buildEditions(viewerEditions, selectViewerEdition);
+  const direct = route();
+  selectGalleryEdition(direct.edition || "worn");
+  if (direct.post) openPost(direct.post, null, direct.edition);
 } catch (error) {
   const message = document.getElementById("catalog-error");
   message.textContent = "Не удалось открыть список. Обнови страницу или скачай общий архив.";
