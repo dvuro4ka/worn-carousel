@@ -55,6 +55,7 @@ img{display:block;width:100%;height:auto}
 .edition[aria-pressed=true]{border-color:#9c9b8b;background:#e8e5d7}
 .edition__swatch{flex:none;width:12px;height:12px;background:var(--ink);border:1px solid #6b6b5b}
 .edition[data-edition=worn] .edition__swatch{background:var(--lime)}
+.edition[data-edition=creative] .edition__swatch{background:linear-gradient(135deg,#d62632 50%,#fae09c 50%)}
 .edition[data-edition=archive] .edition__swatch{background:#8c372b}
 .edition[data-edition=track] .edition__swatch{background:#1423ba}
 .filter{min-height:44px;padding:8px 13px;border:1px solid var(--line);background:transparent;font-size:.82rem;font-weight:650;transition:background .16s,border .16s}
@@ -104,6 +105,7 @@ img{display:block;width:100%;height:auto}
 .thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .viewer__edition-picker{margin-bottom:13px}
 .viewer__edition-picker .editions{width:fit-content}
+.edition-note{font-size:.77rem;line-height:1.35;color:var(--muted);margin:0 0 12px}
 .thumbs button{min-width:0;min-height:44px;padding:0;border:1px solid transparent;background:var(--surface)}
 .thumbs button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}
 .thumbs img{aspect-ratio:4/5;object-fit:cover}
@@ -123,7 +125,7 @@ img{display:block;width:100%;height:auto}
  .hero__photo{position:static;order:1;width:100%;flex:1;min-height:clamp(220px,41svh,410px);aspect-ratio:auto;display:grid}.hero__photo img{min-height:100%;max-height:430px;object-position:53% 52%}
  .section-head{display:block}.section-head .btn{margin-top:14px}
  .catalog__toolbar{display:grid;margin:19px 0 17px}.catalog__toolbar .edition-picker{grid-row:1}
- .editions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.viewer__edition-picker .editions{width:100%}
+ .editions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.viewer__edition-picker .editions{width:100%}
  .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 10px}.filter{text-align:left}.filter:first-child{grid-column:1/-1}
  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
  .deck__meta{min-height:60px}.deck__arrow{width:27px;height:27px}.deck__meta{grid-template-columns:minmax(0,1fr) 29px}

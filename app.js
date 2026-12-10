@@ -15,11 +15,11 @@ const copyStatus = document.getElementById("copy-status");
 const archiveNote = document.getElementById("archive-note");
 const galleryEditions = document.getElementById("gallery-editions");
 const viewerEditions = document.getElementById("viewer-editions");
-const editions = new Map([["worn", "WORN"], ["archive", "Архив"], ["track", "Спорт"]]);
+const editions = new Map([["creative", "Креатив"], ["worn", "WORN"], ["archive", "Архив"], ["track", "Спорт"]]);
 const pageSize = 12;
 let posts = [];
 let picked = "all";
-let galleryEdition = "worn";
+let galleryEdition = "creative";
 let viewingEdition = "worn";
 let page = 1;
 let opened = null;
@@ -47,6 +47,7 @@ function coverImage(path, alt, loading = "lazy") {
 }
 
 function formatTitle(post, index) {
+  if (post.story) return post.story[index].title + " " + post.story[index].body;
   if (index === 0) return post.title;
   if (index === 4) return "На заметку. " + post.close;
   return post.steps[index - 1][0] + ". " + post.steps[index - 1][1];
@@ -60,7 +61,7 @@ function card(post) {
   picture.append(coverImage(post.editions[galleryEdition].thumb, "", "eager"));
   const meta = node("span", "deck__meta");
   const content = node("span");
-  content.append(node("span", "deck__label", post.category), node("span", "deck__title", post.title));
+  content.append(node("span", "deck__label", post.story ? "История в цифрах" : post.category), node("span", "deck__title", post.title));
   const arrow = node("span", "deck__arrow", "↗");
   arrow.setAttribute("aria-hidden", "true");
   meta.append(content, arrow);
@@ -136,7 +137,7 @@ function selectGalleryEdition(id) {
 }
 
 function route() {
-  const parts = /^#deck-(\d{2})(?:-(archive|track))?$/.exec(location.hash);
+  const parts = /^#deck-(\d{2})(?:-(archive|track|creative))?$/.exec(location.hash);
   return parts ? {post: posts.find(post => post.id === parts[1]), edition: parts[2] || "worn"} : {};
 }
 
@@ -160,6 +161,7 @@ function selectViewerEdition(id) {
   if (!opened) return;
   viewingEdition = id;
   markEdition(viewerEditions, id);
+  document.getElementById("edition-note").hidden = id !== "creative";
   const version = opened.editions[id];
   const download = document.getElementById("download");
   download.href = version.download;
@@ -182,7 +184,7 @@ function openPost(post, source, edition = galleryEdition) {
   slideIndex = 0;
   trigger = source;
   document.getElementById("viewer-title").textContent = post.title;
-  document.getElementById("viewer-category").textContent = post.category;
+  document.getElementById("viewer-category").textContent = post.story ? "История в цифрах" : post.category;
   caption.textContent = post.caption;
   copyCaption.textContent = "Скопировать";
   copyStatus.textContent = "";
@@ -257,17 +259,18 @@ copyCaption.addEventListener("click", async () => {
 });
 
 try {
-  const response = await fetch("./catalog.json");
+  const response = await fetch("./catalog.json?v=2");
   if (!response.ok) throw new Error(response.statusText);
   const records = await response.json();
   const groups = new Map(records.map(post => [post.group, post.category]));
   const keys = [...groups.keys()];
-  posts = [...records].sort((a, b) => ((Number(a.id) - 1) % 5) * 6 + keys.indexOf(a.group) - ((Number(b.id) - 1) % 5) * 6 - keys.indexOf(b.group));
+  const rank = post => post.story ? -1 : ((Number(post.id) - 1) % 5) * keys.length + keys.indexOf(post.group);
+  posts = [...records].sort((a, b) => rank(a) - rank(b));
   buildFilters(groups);
   buildEditions(galleryEditions, selectGalleryEdition);
   buildEditions(viewerEditions, selectViewerEdition);
   const direct = route();
-  selectGalleryEdition(direct.edition || "worn");
+  selectGalleryEdition(direct.edition || "creative");
   if (direct.post) openPost(direct.post, null, direct.edition);
 } catch (error) {
   const message = document.getElementById("catalog-error");

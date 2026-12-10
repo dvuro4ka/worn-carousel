@@ -76,6 +76,24 @@
         ],
         "thumb": "media/track/01/thumb.webp",
         "download": "downloads/WORN-track-01.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/01/01.jpg",
+          "media/01/02.jpg",
+          "media/01/03.jpg",
+          "media/01/04.jpg",
+          "media/01/05.jpg"
+        ],
+        "previews": [
+          "media/creative/01/thumb.webp",
+          "media/01/02-thumb.webp",
+          "media/01/03-thumb.webp",
+          "media/01/04-thumb.webp",
+          "media/01/05-thumb.webp"
+        ],
+        "thumb": "media/creative/01/thumb.webp",
+        "download": "downloads/WORN-creative-01.zip"
       }
     },
     "sources": []
@@ -157,6 +175,24 @@
         ],
         "thumb": "media/track/02/thumb.webp",
         "download": "downloads/WORN-track-02.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/02/01.jpg",
+          "media/02/02.jpg",
+          "media/02/03.jpg",
+          "media/02/04.jpg",
+          "media/02/05.jpg"
+        ],
+        "previews": [
+          "media/creative/02/thumb.webp",
+          "media/02/02-thumb.webp",
+          "media/02/03-thumb.webp",
+          "media/02/04-thumb.webp",
+          "media/02/05-thumb.webp"
+        ],
+        "thumb": "media/creative/02/thumb.webp",
+        "download": "downloads/WORN-creative-02.zip"
       }
     },
     "sources": [
@@ -240,6 +276,24 @@
         ],
         "thumb": "media/track/03/thumb.webp",
         "download": "downloads/WORN-track-03.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/03/01.jpg",
+          "media/03/02.jpg",
+          "media/03/03.jpg",
+          "media/03/04.jpg",
+          "media/03/05.jpg"
+        ],
+        "previews": [
+          "media/creative/03/thumb.webp",
+          "media/03/02-thumb.webp",
+          "media/03/03-thumb.webp",
+          "media/03/04-thumb.webp",
+          "media/03/05-thumb.webp"
+        ],
+        "thumb": "media/creative/03/thumb.webp",
+        "download": "downloads/WORN-creative-03.zip"
       }
     },
     "sources": [
@@ -323,6 +377,24 @@
         ],
         "thumb": "media/track/04/thumb.webp",
         "download": "downloads/WORN-track-04.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/04/01.jpg",
+          "media/04/02.jpg",
+          "media/04/03.jpg",
+          "media/04/04.jpg",
+          "media/04/05.jpg"
+        ],
+        "previews": [
+          "media/creative/04/thumb.webp",
+          "media/04/02-thumb.webp",
+          "media/04/03-thumb.webp",
+          "media/04/04-thumb.webp",
+          "media/04/05-thumb.webp"
+        ],
+        "thumb": "media/creative/04/thumb.webp",
+        "download": "downloads/WORN-creative-04.zip"
       }
     },
     "sources": [
@@ -407,6 +479,24 @@
         ],
         "thumb": "media/track/05/thumb.webp",
         "download": "downloads/WORN-track-05.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/05/01.jpg",
+          "media/05/02.jpg",
+          "media/05/03.jpg",
+          "media/05/04.jpg",
+          "media/05/05.jpg"
+        ],
+        "previews": [
+          "media/creative/05/thumb.webp",
+          "media/05/02-thumb.webp",
+          "media/05/03-thumb.webp",
+          "media/05/04-thumb.webp",
+          "media/05/05-thumb.webp"
+        ],
+        "thumb": "media/creative/05/thumb.webp",
+        "download": "downloads/WORN-creative-05.zip"
       }
     },
     "sources": [
@@ -490,6 +580,24 @@
         ],
         "thumb": "media/track/06/thumb.webp",
         "download": "downloads/WORN-track-06.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/06/01.jpg",
+          "media/06/02.jpg",
+          "media/06/03.jpg",
+          "media/06/04.jpg",
+          "media/06/05.jpg"
+        ],
+        "previews": [
+          "media/creative/06/thumb.webp",
+          "media/06/02-thumb.webp",
+          "media/06/03-thumb.webp",
+          "media/06/04-thumb.webp",
+          "media/06/05-thumb.webp"
+        ],
+        "thumb": "media/creative/06/thumb.webp",
+        "download": "downloads/WORN-creative-06.zip"
       }
     },
     "sources": [
@@ -574,6 +682,24 @@
         ],
         "thumb": "media/track/07/thumb.webp",
         "download": "downloads/WORN-track-07.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/07/01.jpg",
+          "media/07/02.jpg",
+          "media/07/03.jpg",
+          "media/07/04.jpg",
+          "media/07/05.jpg"
+        ],
+        "previews": [
+          "media/creative/07/thumb.webp",
+          "media/07/02-thumb.webp",
+          "media/07/03-thumb.webp",
+          "media/07/04-thumb.webp",
+          "media/07/05-thumb.webp"
+        ],
+        "thumb": "media/creative/07/thumb.webp",
+        "download": "downloads/WORN-creative-07.zip"
       }
     },
     "sources": [
@@ -658,6 +784,24 @@
         ],
         "thumb": "media/track/08/thumb.webp",
         "download": "downloads/WORN-track-08.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/08/01.jpg",
+          "media/08/02.jpg",
+          "media/08/03.jpg",
+          "media/08/04.jpg",
+          "media/08/05.jpg"
+        ],
+        "previews": [
+          "media/creative/08/thumb.webp",
+          "media/08/02-thumb.webp",
+          "media/08/03-thumb.webp",
+          "media/08/04-thumb.webp",
+          "media/08/05-thumb.webp"
+        ],
+        "thumb": "media/creative/08/thumb.webp",
+        "download": "downloads/WORN-creative-08.zip"
       }
     },
     "sources": [
@@ -742,6 +886,24 @@
         ],
         "thumb": "media/track/09/thumb.webp",
         "download": "downloads/WORN-track-09.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/09/01.jpg",
+          "media/09/02.jpg",
+          "media/09/03.jpg",
+          "media/09/04.jpg",
+          "media/09/05.jpg"
+        ],
+        "previews": [
+          "media/creative/09/thumb.webp",
+          "media/09/02-thumb.webp",
+          "media/09/03-thumb.webp",
+          "media/09/04-thumb.webp",
+          "media/09/05-thumb.webp"
+        ],
+        "thumb": "media/creative/09/thumb.webp",
+        "download": "downloads/WORN-creative-09.zip"
       }
     },
     "sources": [
@@ -825,6 +987,24 @@
         ],
         "thumb": "media/track/10/thumb.webp",
         "download": "downloads/WORN-track-10.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/10/01.jpg",
+          "media/10/02.jpg",
+          "media/10/03.jpg",
+          "media/10/04.jpg",
+          "media/10/05.jpg"
+        ],
+        "previews": [
+          "media/creative/10/thumb.webp",
+          "media/10/02-thumb.webp",
+          "media/10/03-thumb.webp",
+          "media/10/04-thumb.webp",
+          "media/10/05-thumb.webp"
+        ],
+        "thumb": "media/creative/10/thumb.webp",
+        "download": "downloads/WORN-creative-10.zip"
       }
     },
     "sources": [
@@ -908,6 +1088,24 @@
         ],
         "thumb": "media/track/11/thumb.webp",
         "download": "downloads/WORN-track-11.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/11/01.jpg",
+          "media/11/02.jpg",
+          "media/11/03.jpg",
+          "media/11/04.jpg",
+          "media/11/05.jpg"
+        ],
+        "previews": [
+          "media/creative/11/thumb.webp",
+          "media/11/02-thumb.webp",
+          "media/11/03-thumb.webp",
+          "media/11/04-thumb.webp",
+          "media/11/05-thumb.webp"
+        ],
+        "thumb": "media/creative/11/thumb.webp",
+        "download": "downloads/WORN-creative-11.zip"
       }
     },
     "sources": [
@@ -991,6 +1189,24 @@
         ],
         "thumb": "media/track/12/thumb.webp",
         "download": "downloads/WORN-track-12.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/12/01.jpg",
+          "media/12/02.jpg",
+          "media/12/03.jpg",
+          "media/12/04.jpg",
+          "media/12/05.jpg"
+        ],
+        "previews": [
+          "media/creative/12/thumb.webp",
+          "media/12/02-thumb.webp",
+          "media/12/03-thumb.webp",
+          "media/12/04-thumb.webp",
+          "media/12/05-thumb.webp"
+        ],
+        "thumb": "media/creative/12/thumb.webp",
+        "download": "downloads/WORN-creative-12.zip"
       }
     },
     "sources": [
@@ -1074,6 +1290,24 @@
         ],
         "thumb": "media/track/13/thumb.webp",
         "download": "downloads/WORN-track-13.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/13/01.jpg",
+          "media/13/02.jpg",
+          "media/13/03.jpg",
+          "media/13/04.jpg",
+          "media/13/05.jpg"
+        ],
+        "previews": [
+          "media/creative/13/thumb.webp",
+          "media/13/02-thumb.webp",
+          "media/13/03-thumb.webp",
+          "media/13/04-thumb.webp",
+          "media/13/05-thumb.webp"
+        ],
+        "thumb": "media/creative/13/thumb.webp",
+        "download": "downloads/WORN-creative-13.zip"
       }
     },
     "sources": [
@@ -1158,11 +1392,27 @@
         ],
         "thumb": "media/track/14/thumb.webp",
         "download": "downloads/WORN-track-14.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/14/01.jpg",
+          "media/14/02.jpg",
+          "media/14/03.jpg",
+          "media/14/04.jpg",
+          "media/14/05.jpg"
+        ],
+        "previews": [
+          "media/creative/14/thumb.webp",
+          "media/14/02-thumb.webp",
+          "media/14/03-thumb.webp",
+          "media/14/04-thumb.webp",
+          "media/14/05-thumb.webp"
+        ],
+        "thumb": "media/creative/14/thumb.webp",
+        "download": "downloads/WORN-creative-14.zip"
       }
     },
-    "sources": [
-      "https://t.me/wornitem/99"
-    ]
+    "sources": []
   },
   {
     "id": "15",
@@ -1241,11 +1491,27 @@
         ],
         "thumb": "media/track/15/thumb.webp",
         "download": "downloads/WORN-track-15.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/15/01.jpg",
+          "media/15/02.jpg",
+          "media/15/03.jpg",
+          "media/15/04.jpg",
+          "media/15/05.jpg"
+        ],
+        "previews": [
+          "media/creative/15/thumb.webp",
+          "media/15/02-thumb.webp",
+          "media/15/03-thumb.webp",
+          "media/15/04-thumb.webp",
+          "media/15/05-thumb.webp"
+        ],
+        "thumb": "media/creative/15/thumb.webp",
+        "download": "downloads/WORN-creative-15.zip"
       }
     },
-    "sources": [
-      "https://t.me/wornitem/104"
-    ]
+    "sources": []
   },
   {
     "id": "16",
@@ -1324,6 +1590,24 @@
         ],
         "thumb": "media/track/16/thumb.webp",
         "download": "downloads/WORN-track-16.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/16/01.jpg",
+          "media/16/02.jpg",
+          "media/16/03.jpg",
+          "media/16/04.jpg",
+          "media/16/05.jpg"
+        ],
+        "previews": [
+          "media/creative/16/thumb.webp",
+          "media/16/02-thumb.webp",
+          "media/16/03-thumb.webp",
+          "media/16/04-thumb.webp",
+          "media/16/05-thumb.webp"
+        ],
+        "thumb": "media/creative/16/thumb.webp",
+        "download": "downloads/WORN-creative-16.zip"
       }
     },
     "sources": []
@@ -1405,6 +1689,24 @@
         ],
         "thumb": "media/track/17/thumb.webp",
         "download": "downloads/WORN-track-17.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/17/01.jpg",
+          "media/17/02.jpg",
+          "media/17/03.jpg",
+          "media/17/04.jpg",
+          "media/17/05.jpg"
+        ],
+        "previews": [
+          "media/creative/17/thumb.webp",
+          "media/17/02-thumb.webp",
+          "media/17/03-thumb.webp",
+          "media/17/04-thumb.webp",
+          "media/17/05-thumb.webp"
+        ],
+        "thumb": "media/creative/17/thumb.webp",
+        "download": "downloads/WORN-creative-17.zip"
       }
     },
     "sources": [
@@ -1488,6 +1790,24 @@
         ],
         "thumb": "media/track/18/thumb.webp",
         "download": "downloads/WORN-track-18.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/18/01.jpg",
+          "media/18/02.jpg",
+          "media/18/03.jpg",
+          "media/18/04.jpg",
+          "media/18/05.jpg"
+        ],
+        "previews": [
+          "media/creative/18/thumb.webp",
+          "media/18/02-thumb.webp",
+          "media/18/03-thumb.webp",
+          "media/18/04-thumb.webp",
+          "media/18/05-thumb.webp"
+        ],
+        "thumb": "media/creative/18/thumb.webp",
+        "download": "downloads/WORN-creative-18.zip"
       }
     },
     "sources": [
@@ -1571,6 +1891,24 @@
         ],
         "thumb": "media/track/19/thumb.webp",
         "download": "downloads/WORN-track-19.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/19/01.jpg",
+          "media/19/02.jpg",
+          "media/19/03.jpg",
+          "media/19/04.jpg",
+          "media/19/05.jpg"
+        ],
+        "previews": [
+          "media/creative/19/thumb.webp",
+          "media/19/02-thumb.webp",
+          "media/19/03-thumb.webp",
+          "media/19/04-thumb.webp",
+          "media/19/05-thumb.webp"
+        ],
+        "thumb": "media/creative/19/thumb.webp",
+        "download": "downloads/WORN-creative-19.zip"
       }
     },
     "sources": []
@@ -1652,6 +1990,24 @@
         ],
         "thumb": "media/track/20/thumb.webp",
         "download": "downloads/WORN-track-20.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/20/01.jpg",
+          "media/20/02.jpg",
+          "media/20/03.jpg",
+          "media/20/04.jpg",
+          "media/20/05.jpg"
+        ],
+        "previews": [
+          "media/creative/20/thumb.webp",
+          "media/20/02-thumb.webp",
+          "media/20/03-thumb.webp",
+          "media/20/04-thumb.webp",
+          "media/20/05-thumb.webp"
+        ],
+        "thumb": "media/creative/20/thumb.webp",
+        "download": "downloads/WORN-creative-20.zip"
       }
     },
     "sources": [
@@ -1736,6 +2092,24 @@
         ],
         "thumb": "media/track/21/thumb.webp",
         "download": "downloads/WORN-track-21.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/21/01.jpg",
+          "media/21/02.jpg",
+          "media/21/03.jpg",
+          "media/21/04.jpg",
+          "media/21/05.jpg"
+        ],
+        "previews": [
+          "media/creative/21/thumb.webp",
+          "media/21/02-thumb.webp",
+          "media/21/03-thumb.webp",
+          "media/21/04-thumb.webp",
+          "media/21/05-thumb.webp"
+        ],
+        "thumb": "media/creative/21/thumb.webp",
+        "download": "downloads/WORN-creative-21.zip"
       }
     },
     "sources": []
@@ -1817,6 +2191,24 @@
         ],
         "thumb": "media/track/22/thumb.webp",
         "download": "downloads/WORN-track-22.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/22/01.jpg",
+          "media/22/02.jpg",
+          "media/22/03.jpg",
+          "media/22/04.jpg",
+          "media/22/05.jpg"
+        ],
+        "previews": [
+          "media/creative/22/thumb.webp",
+          "media/22/02-thumb.webp",
+          "media/22/03-thumb.webp",
+          "media/22/04-thumb.webp",
+          "media/22/05-thumb.webp"
+        ],
+        "thumb": "media/creative/22/thumb.webp",
+        "download": "downloads/WORN-creative-22.zip"
       }
     },
     "sources": [
@@ -1901,6 +2293,24 @@
         ],
         "thumb": "media/track/23/thumb.webp",
         "download": "downloads/WORN-track-23.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/23/01.jpg",
+          "media/23/02.jpg",
+          "media/23/03.jpg",
+          "media/23/04.jpg",
+          "media/23/05.jpg"
+        ],
+        "previews": [
+          "media/creative/23/thumb.webp",
+          "media/23/02-thumb.webp",
+          "media/23/03-thumb.webp",
+          "media/23/04-thumb.webp",
+          "media/23/05-thumb.webp"
+        ],
+        "thumb": "media/creative/23/thumb.webp",
+        "download": "downloads/WORN-creative-23.zip"
       }
     },
     "sources": []
@@ -1982,6 +2392,24 @@
         ],
         "thumb": "media/track/24/thumb.webp",
         "download": "downloads/WORN-track-24.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/24/01.jpg",
+          "media/24/02.jpg",
+          "media/24/03.jpg",
+          "media/24/04.jpg",
+          "media/24/05.jpg"
+        ],
+        "previews": [
+          "media/creative/24/thumb.webp",
+          "media/24/02-thumb.webp",
+          "media/24/03-thumb.webp",
+          "media/24/04-thumb.webp",
+          "media/24/05-thumb.webp"
+        ],
+        "thumb": "media/creative/24/thumb.webp",
+        "download": "downloads/WORN-creative-24.zip"
       }
     },
     "sources": [
@@ -2066,6 +2494,24 @@
         ],
         "thumb": "media/track/25/thumb.webp",
         "download": "downloads/WORN-track-25.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/25/01.jpg",
+          "media/25/02.jpg",
+          "media/25/03.jpg",
+          "media/25/04.jpg",
+          "media/25/05.jpg"
+        ],
+        "previews": [
+          "media/creative/25/thumb.webp",
+          "media/25/02-thumb.webp",
+          "media/25/03-thumb.webp",
+          "media/25/04-thumb.webp",
+          "media/25/05-thumb.webp"
+        ],
+        "thumb": "media/creative/25/thumb.webp",
+        "download": "downloads/WORN-creative-25.zip"
       }
     },
     "sources": [
@@ -2149,6 +2595,24 @@
         ],
         "thumb": "media/track/26/thumb.webp",
         "download": "downloads/WORN-track-26.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/26/01.jpg",
+          "media/26/02.jpg",
+          "media/26/03.jpg",
+          "media/26/04.jpg",
+          "media/26/05.jpg"
+        ],
+        "previews": [
+          "media/creative/26/thumb.webp",
+          "media/26/02-thumb.webp",
+          "media/26/03-thumb.webp",
+          "media/26/04-thumb.webp",
+          "media/26/05-thumb.webp"
+        ],
+        "thumb": "media/creative/26/thumb.webp",
+        "download": "downloads/WORN-creative-26.zip"
       }
     },
     "sources": [
@@ -2232,11 +2696,27 @@
         ],
         "thumb": "media/track/27/thumb.webp",
         "download": "downloads/WORN-track-27.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/27/01.jpg",
+          "media/27/02.jpg",
+          "media/27/03.jpg",
+          "media/27/04.jpg",
+          "media/27/05.jpg"
+        ],
+        "previews": [
+          "media/creative/27/thumb.webp",
+          "media/27/02-thumb.webp",
+          "media/27/03-thumb.webp",
+          "media/27/04-thumb.webp",
+          "media/27/05-thumb.webp"
+        ],
+        "thumb": "media/creative/27/thumb.webp",
+        "download": "downloads/WORN-creative-27.zip"
       }
     },
-    "sources": [
-      "https://t.me/wornitem/101"
-    ]
+    "sources": []
   },
   {
     "id": "28",
@@ -2315,11 +2795,27 @@
         ],
         "thumb": "media/track/28/thumb.webp",
         "download": "downloads/WORN-track-28.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/28/01.jpg",
+          "media/28/02.jpg",
+          "media/28/03.jpg",
+          "media/28/04.jpg",
+          "media/28/05.jpg"
+        ],
+        "previews": [
+          "media/creative/28/thumb.webp",
+          "media/28/02-thumb.webp",
+          "media/28/03-thumb.webp",
+          "media/28/04-thumb.webp",
+          "media/28/05-thumb.webp"
+        ],
+        "thumb": "media/creative/28/thumb.webp",
+        "download": "downloads/WORN-creative-28.zip"
       }
     },
-    "sources": [
-      "https://t.me/wornitem/106"
-    ]
+    "sources": []
   },
   {
     "id": "29",
@@ -2398,6 +2894,24 @@
         ],
         "thumb": "media/track/29/thumb.webp",
         "download": "downloads/WORN-track-29.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/29/01.jpg",
+          "media/29/02.jpg",
+          "media/29/03.jpg",
+          "media/29/04.jpg",
+          "media/29/05.jpg"
+        ],
+        "previews": [
+          "media/creative/29/thumb.webp",
+          "media/29/02-thumb.webp",
+          "media/29/03-thumb.webp",
+          "media/29/04-thumb.webp",
+          "media/29/05-thumb.webp"
+        ],
+        "thumb": "media/creative/29/thumb.webp",
+        "download": "downloads/WORN-creative-29.zip"
       }
     },
     "sources": [
@@ -2481,8 +2995,252 @@
         ],
         "thumb": "media/track/30/thumb.webp",
         "download": "downloads/WORN-track-30.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/30/01.jpg",
+          "media/30/02.jpg",
+          "media/30/03.jpg",
+          "media/30/04.jpg",
+          "media/30/05.jpg"
+        ],
+        "previews": [
+          "media/creative/30/thumb.webp",
+          "media/30/02-thumb.webp",
+          "media/30/03-thumb.webp",
+          "media/30/04-thumb.webp",
+          "media/30/05-thumb.webp"
+        ],
+        "thumb": "media/creative/30/thumb.webp",
+        "download": "downloads/WORN-creative-30.zip"
       }
     },
     "sources": []
+  },
+  {
+    "id": "31",
+    "group": "archive",
+    "category": "Винтаж и спорт",
+    "title": "Одно худи. Пять кадров.",
+    "deck": "Архивный лот Fila XL по схеме «История в цифрах».",
+    "close": "Общий план → детали → замеры. Архивный пост — @wornitem / X015.",
+    "photo": "tg-92-06.jpg",
+    "caption": "Одно худи. Пять кадров.\n\nВ архивной карточке WORN от 29 октября 2026 года — серое Fila, размер XL, оценка состояния 9/10. В альбоме пять фотографий, а в описании отмечены два нюанса: катышки и маленькое пятно.\n\nЧто смотреть при выборе: сначала общий силуэт и спинку, затем капюшон, манжету и поверхность ткани. По этим ракурсам можно понять конструкцию и фактуру. Если важен конкретный след, попроси показать его отдельно. Для посадки сравни замеры с любимым худи.\n\nАрхивный лот #X015. Пост и фотографии: https://t.me/wornitem/92\n\n@wornitem",
+    "source": "https://t.me/wornitem/92",
+    "story": [
+      {
+        "kicker": "ИСТОРИЯ В ЦИФРАХ",
+        "title": "Одно худи. Пять кадров.",
+        "body": "Fila XL · архивный лот X015",
+        "photos": [
+          "tg-92-06.jpg"
+        ]
+      },
+      {
+        "kicker": "ГЕРОЙ ВЫПУСКА",
+        "title": "Серое худи Fila",
+        "body": "Передний карман, капюшон на шнурке и вышитый логотип видно на общем кадре.",
+        "photos": [
+          "tg-92-06.jpg"
+        ]
+      },
+      {
+        "kicker": "ОЦЕНКА В ПОСТЕ",
+        "title": "9 из 10",
+        "body": "Так WORN оценил состояние этого лота. Рядом с оценкой есть отдельная заметка о следах носки.",
+        "photos": [
+          "tg-92-09.jpg"
+        ]
+      },
+      {
+        "kicker": "РАЗМЕР В ПОСТЕ",
+        "title": "XL",
+        "body": "Для посадки сравни ширину, длину и рукав с любимым худи. В архивном посте замеров нет.",
+        "photos": [
+          "tg-92-10.jpg"
+        ]
+      },
+      {
+        "kicker": "РАКУРСЫ",
+        "title": "5 фото одной вещи",
+        "body": "Общий план, капюшон, манжета, перед и спинка.",
+        "photos": [
+          "tg-92-06.jpg",
+          "tg-92-07.jpg",
+          "tg-92-08.jpg",
+          "tg-92-09.jpg",
+          "tg-92-10.jpg"
+        ],
+        "labels": [
+          "Общий план",
+          "Капюшон",
+          "Манжета",
+          "Перед",
+          "Спинка"
+        ]
+      },
+      {
+        "kicker": "ЗАМЕТКА О СОСТОЯНИИ",
+        "title": "2 нюанса",
+        "body": "В описании указаны катышки и маленькое пятно. Эти кадры показывают детали вещи. Сам след лучше попросить снять отдельно.",
+        "photos": [
+          "tg-92-08.jpg",
+          "tg-92-09.jpg"
+        ],
+        "labels": [
+          "Манжета",
+          "Ткань спереди"
+        ]
+      },
+      {
+        "kicker": "ПЕРЕД ПОКУПКОЙ",
+        "title": "Что ещё уточнить",
+        "body": "Попроси крупный кадр пятна и замеры худи. Сравни их с вещью из своего шкафа.",
+        "photos": [
+          "tg-92-07.jpg"
+        ]
+      },
+      {
+        "kicker": "ОТ АРХИВА К ВЫБОРУ",
+        "title": "Что известно о X015",
+        "body": "Серое худи Fila из Telegram WORN.",
+        "rows": [
+          [
+            "29.10.2026",
+            "Пост в канале"
+          ],
+          [
+            "В описании",
+            "Fila · XL · 9/10"
+          ],
+          [
+            "В альбоме",
+            "Пять ракурсов"
+          ],
+          [
+            "При выборе",
+            "Сверить замеры и статус"
+          ]
+        ],
+        "photos": []
+      },
+      {
+        "kicker": "НА ЗАМЕТКУ",
+        "title": "Сохрани порядок",
+        "body": "Общий план → детали → замеры. Архивный пост — @wornitem / X015.",
+        "photos": [
+          "tg-92-06.jpg"
+        ]
+      }
+    ],
+    "editions": {
+      "worn": {
+        "files": [
+          "media/31/01.jpg",
+          "media/31/02.jpg",
+          "media/31/03.jpg",
+          "media/31/04.jpg",
+          "media/31/05.jpg",
+          "media/31/06.jpg",
+          "media/31/07.jpg",
+          "media/31/08.jpg",
+          "media/31/09.jpg"
+        ],
+        "previews": [
+          "media/31/thumb.webp",
+          "media/31/02-thumb.webp",
+          "media/31/03-thumb.webp",
+          "media/31/04-thumb.webp",
+          "media/31/05-thumb.webp",
+          "media/31/06-thumb.webp",
+          "media/31/07-thumb.webp",
+          "media/31/08-thumb.webp",
+          "media/31/09-thumb.webp"
+        ],
+        "thumb": "media/31/thumb.webp",
+        "download": "downloads/WORN-31.zip"
+      },
+      "archive": {
+        "files": [
+          "media/archive/31/01.jpg",
+          "media/archive/31/02.jpg",
+          "media/archive/31/03.jpg",
+          "media/archive/31/04.jpg",
+          "media/archive/31/05.jpg",
+          "media/archive/31/06.jpg",
+          "media/archive/31/07.jpg",
+          "media/archive/31/08.jpg",
+          "media/archive/31/09.jpg"
+        ],
+        "previews": [
+          "media/archive/31/thumb.webp",
+          "media/archive/31/02-thumb.webp",
+          "media/archive/31/03-thumb.webp",
+          "media/archive/31/04-thumb.webp",
+          "media/archive/31/05-thumb.webp",
+          "media/archive/31/06-thumb.webp",
+          "media/archive/31/07-thumb.webp",
+          "media/archive/31/08-thumb.webp",
+          "media/archive/31/09-thumb.webp"
+        ],
+        "thumb": "media/archive/31/thumb.webp",
+        "download": "downloads/WORN-archive-31.zip"
+      },
+      "track": {
+        "files": [
+          "media/track/31/01.jpg",
+          "media/track/31/02.jpg",
+          "media/track/31/03.jpg",
+          "media/track/31/04.jpg",
+          "media/track/31/05.jpg",
+          "media/track/31/06.jpg",
+          "media/track/31/07.jpg",
+          "media/track/31/08.jpg",
+          "media/track/31/09.jpg"
+        ],
+        "previews": [
+          "media/track/31/thumb.webp",
+          "media/track/31/02-thumb.webp",
+          "media/track/31/03-thumb.webp",
+          "media/track/31/04-thumb.webp",
+          "media/track/31/05-thumb.webp",
+          "media/track/31/06-thumb.webp",
+          "media/track/31/07-thumb.webp",
+          "media/track/31/08-thumb.webp",
+          "media/track/31/09-thumb.webp"
+        ],
+        "thumb": "media/track/31/thumb.webp",
+        "download": "downloads/WORN-track-31.zip"
+      },
+      "creative": {
+        "files": [
+          "media/creative/31/01.jpg",
+          "media/31/02.jpg",
+          "media/31/03.jpg",
+          "media/31/04.jpg",
+          "media/31/05.jpg",
+          "media/31/06.jpg",
+          "media/31/07.jpg",
+          "media/31/08.jpg",
+          "media/31/09.jpg"
+        ],
+        "previews": [
+          "media/creative/31/thumb.webp",
+          "media/31/02-thumb.webp",
+          "media/31/03-thumb.webp",
+          "media/31/04-thumb.webp",
+          "media/31/05-thumb.webp",
+          "media/31/06-thumb.webp",
+          "media/31/07-thumb.webp",
+          "media/31/08-thumb.webp",
+          "media/31/09-thumb.webp"
+        ],
+        "thumb": "media/creative/31/thumb.webp",
+        "download": "downloads/WORN-creative-31.zip"
+      }
+    },
+    "sources": [
+      "https://t.me/wornitem/92"
+    ]
   }
 ]
