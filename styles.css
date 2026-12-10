@@ -16,7 +16,7 @@ img{display:block;width:100%;height:auto}
 .skip-link:focus{position:absolute;top:8px;left:8px;z-index:10;background:var(--lime);padding:11px 16px}
 .site-header{position:absolute;inset:0 0 auto;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 .site-header__row{min-height:70px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}
-.wordmark{width:max-content;min-height:44px;display:inline-flex;align-items:center;font-size:1.55rem;font-weight:900;letter-spacing:-.09em}
+.wordmark{width:max-content;min-height:44px;display:inline-flex;align-items:center;font-size:1.55rem;font-weight:900;letter-spacing:-.057em}
 .wordmark span{color:var(--accent);padding-left:1px}
 .site-nav{display:flex;gap:28px;align-items:center;color:var(--muted);font-size:.875rem}
 .site-nav a,.text-link{min-height:44px;display:inline-flex;align-items:center;gap:8px;transition:color .18s ease}
@@ -26,7 +26,7 @@ img{display:block;width:100%;height:auto}
 .hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:105px 0 42px}
 .hero__layout{position:relative}
 .hero__copy{width:min(100%,520px);padding:clamp(28px,3.8vw,56px);background:var(--bg)}
-.hero__copy h1{font-size:clamp(4rem,6.65vw,6.6rem);line-height:.9;letter-spacing:-.09em;font-weight:870}
+.hero__copy h1{font-size:clamp(4rem,6.2vw,6.3rem);line-height:.9;letter-spacing:-.059em;font-weight:870}
 .hero__copy h1 span{color:#659400}
 .hero__copy>p{max-width:31ch;margin-top:27px;color:var(--muted);font-size:clamp(1rem,1.7vw,1.32rem);line-height:1.45}
 .hero__action{margin-top:30px}
@@ -42,15 +42,14 @@ img{display:block;width:100%;height:auto}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(1px)}
 .section{border-top:1px solid var(--line)}
-.catalog{padding:clamp(29px,4vw,58px) 0 28px;min-height:100svh;background:#eeece2}
+.catalog{padding:clamp(28px,2.4vw,35px) 0 17px;min-height:100svh;background:#eeece2}
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px}
-.section-head h2,.project h2{font-size:clamp(2.35rem,4vw,4.25rem);line-height:1;letter-spacing:-.075em;font-weight:800}
-.section-head p{margin-top:10px;color:var(--muted);max-width:54ch}
+.section-head h2,.project h2{font-size:clamp(2.35rem,4vw,4.25rem);line-height:1;letter-spacing:-.055em;font-weight:800}
 .filters{display:flex;flex-wrap:wrap;gap:7px;margin:19px 0 17px}
 .filter{min-height:44px;padding:8px 13px;border:1px solid var(--line);background:transparent;font-size:.82rem;font-weight:650;transition:background .16s,border .16s}
 .filter[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .filter:hover:not([aria-pressed=true]){background:var(--lime);border-color:#b5ce59}
-.card-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.card-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;align-items:start}
 .deck{padding:0;text-align:left;border:0;background:none;display:block;width:100%;transition:transform .18s}
 .deck__picture{display:block;aspect-ratio:4/5;overflow:hidden;background:#d6d3c7}
 .deck__picture img{width:100%;height:100%;object-fit:cover;transition:transform .22s}
@@ -108,7 +107,7 @@ img{display:block;width:100%;height:auto}
  .hero{min-height:100svh;padding:58px 0 0;display:flex;flex-direction:column;justify-content:flex-start}.hero__layout{order:0}.hero__copy{width:auto;padding:28px 0 22px}
  .hero__copy h1{font-size:clamp(3.65rem,13.3vw,6.1rem)}.hero__copy>p{margin-top:16px}.hero__action{margin-top:20px}.hero__meta{margin-top:17px}
  .hero__photo{position:static;order:1;width:100%;flex:1;min-height:clamp(220px,41svh,410px);aspect-ratio:auto;display:grid}.hero__photo img{min-height:100%;max-height:430px;object-position:53% 52%}
- .section-head{display:block}.section-head .btn{margin-top:14px}.section-head p{font-size:.93rem}
+ .section-head{display:block}.section-head .btn{margin-top:14px}
  .filters{margin:20px 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 10px}.filter{text-align:left}
  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
  .deck__meta{min-height:60px}.deck__arrow{width:27px;height:27px}.deck__meta{grid-template-columns:minmax(0,1fr) 29px}

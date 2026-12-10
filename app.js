@@ -29,13 +29,13 @@ function node(tag, className, content) {
   return element;
 }
 
-function coverImage(path, alt) {
+function coverImage(path, alt, loading = "lazy") {
   const image = node("img");
   image.src = path;
   image.alt = alt;
   image.width = 540;
   image.height = 675;
-  image.loading = "lazy";
+  image.loading = loading;
   image.decoding = "async";
   return image;
 }
@@ -51,7 +51,7 @@ function card(post) {
   button.type = "button";
   button.dataset.deck = post.id;
   const picture = node("span", "deck__picture");
-  picture.append(coverImage(post.thumb, ""));
+  picture.append(coverImage(post.thumb, "", "eager"));
   const meta = node("span", "deck__meta");
   const content = node("span");
   content.append(node("span", "deck__label", post.category), node("span", "deck__title", post.title));
